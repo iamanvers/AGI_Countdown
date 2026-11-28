@@ -1,17 +1,17 @@
 {
-  "runId": "refresh-hourly-20261128T095311727Z-strong-agi",
-  "ts": "2026-11-28T09:53:11.727Z",
+  "runId": "refresh-daily-20261128T152825387Z-strong-agi",
+  "ts": "2026-11-28T15:28:25.387Z",
   "definition": "strong-agi",
-  "tAgi": "2039-05-31T16:29:34.610Z",
+  "tAgi": "2039-06-02T10:17:41.825Z",
   "progress": 31.045,
   "band": {
-    "earlyP10": "2031-11-29T07:42:54.831Z",
-    "lateP90": "2046-12-01T01:16:14.389Z",
-    "likelyEarly": "2035-08-30T12:06:14.720Z",
-    "likelyLate": "2043-03-01T20:52:54.500Z"
+    "earlyP10": "2031-11-30T03:47:22.604Z",
+    "lateP90": "2046-12-03T16:48:01.046Z",
+    "likelyEarly": "2035-08-31T19:02:32.214Z",
+    "likelyLate": "2043-03-04T01:32:51.436Z"
   },
   "anchor": "2040-01-01T00:00:00.000Z",
-  "deltaMonths": -7.041222,
+  "deltaMonths": -6.983997,
   "movers": [
     {
       "factorId": "training-compute-growth",
@@ -86,16 +86,16 @@
       "citation": "https://ifr.org/worldrobotics/"
     },
     {
-      "factorId": "research-velocity",
-      "contributionMonths": -0.59388,
-      "rationale": "Research velocity is moderate at 0.49 — a tailwind pulling the date sooner.",
-      "citation": "https://arxiv.org/list/cs.AI/recent"
-    },
-    {
       "factorId": "safety-eval-pressure",
       "contributionMonths": 0.593005,
       "rationale": "Safety-eval pressure is moderate at 0.45 — a headwind pushing the date later.",
       "citation": "https://www.aisi.gov.uk/"
+    },
+    {
+      "factorId": "research-velocity",
+      "contributionMonths": -0.541764,
+      "rationale": "Research velocity is moderate at 0.45 — a tailwind pulling the date sooner.",
+      "citation": "https://arxiv.org/list/cs.AI/recent"
     },
     {
       "factorId": "labor-automation-exposure",
@@ -105,14 +105,14 @@
     },
     {
       "factorId": "macro-headwinds",
-      "contributionMonths": 0.436033,
+      "contributionMonths": 0.437122,
       "rationale": "Macro & bubble risk is running low at 0.20 — a headwind pushing the date later.",
       "citation": "https://fred.stlouisfed.org/series/RECPROUSM156N"
     },
     {
       "factorId": "capital-formation",
-      "contributionMonths": -0.28428,
-      "rationale": "AI capital formation is running low at 0.21 — a tailwind pulling the date sooner.",
+      "contributionMonths": -0.27186,
+      "rationale": "AI capital formation is running low at 0.20 — a tailwind pulling the date sooner.",
       "citation": "https://hai.stanford.edu/ai-index/2025-ai-index-report"
     },
     {
@@ -123,8 +123,8 @@
     },
     {
       "factorId": "frontier-release-cadence",
-      "contributionMonths": -0.0154,
-      "rationale": "Frontier release cadence is running low at 0.01 — a tailwind pulling the date sooner.",
+      "contributionMonths": -0.0238,
+      "rationale": "Frontier release cadence is running low at 0.02 — a tailwind pulling the date sooner.",
       "citation": "https://epoch.ai/data/notable-ai-models"
     }
   ]
