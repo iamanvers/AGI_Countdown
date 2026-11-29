@@ -1,17 +1,17 @@
 {
-  "runId": "refresh-hourly-20261129T060056393Z-transformative-ai",
-  "ts": "2026-11-29T06:00:56.393Z",
+  "runId": "refresh-hourly-20261129T151558438Z-transformative-ai",
+  "ts": "2026-11-29T15:15:58.438Z",
   "definition": "transformative-ai",
-  "tAgi": "2031-08-05T03:13:53.282Z",
+  "tAgi": "2031-08-05T03:35:11.339Z",
   "progress": 42.644,
   "band": {
-    "earlyP10": "2028-10-13T04:51:59.634Z",
-    "lateP90": "2034-05-27T01:35:46.930Z",
-    "likelyEarly": "2030-03-10T04:02:56.458Z",
-    "likelyLate": "2032-12-30T02:24:50.106Z"
+    "earlyP10": "2028-10-13T10:33:31.486Z",
+    "lateP90": "2034-05-26T20:36:51.192Z",
+    "likelyEarly": "2030-03-10T07:04:21.413Z",
+    "likelyLate": "2032-12-30T00:06:01.265Z"
   },
   "anchor": "2032-01-01T00:00:00.000Z",
-  "deltaMonths": -4.890954,
+  "deltaMonths": -4.890468,
   "movers": [
     {
       "factorId": "training-compute-growth",
@@ -81,7 +81,7 @@
     },
     {
       "factorId": "macro-headwinds",
-      "contributionMonths": 0.616521,
+      "contributionMonths": 0.61803,
       "rationale": "Macro & bubble risk is running low at 0.20 — a headwind pushing the date later.",
       "citation": "https://fred.stlouisfed.org/series/RECPROUSM156N"
     },
@@ -105,13 +105,13 @@
     },
     {
       "factorId": "capital-formation",
-      "contributionMonths": -0.369012,
+      "contributionMonths": -0.370944,
       "rationale": "AI capital formation is running low at 0.19 — a tailwind pulling the date sooner.",
       "citation": "https://hai.stanford.edu/ai-index/2025-ai-index-report"
     },
     {
       "factorId": "research-velocity",
-      "contributionMonths": -0.365418,
+      "contributionMonths": -0.364509,
       "rationale": "Research velocity is moderate at 0.40 — a tailwind pulling the date sooner.",
       "citation": "https://arxiv.org/list/cs.AI/recent"
     },
