@@ -1,17 +1,17 @@
 {
-  "runId": "refresh-hourly-20261130T145725715Z-weak-agi",
-  "ts": "2026-11-30T14:57:25.715Z",
+  "runId": "refresh-daily-20261130T190558275Z-weak-agi",
+  "ts": "2026-11-30T19:05:58.275Z",
   "definition": "weak-agi",
-  "tAgi": "2027-10-08T18:33:43.204Z",
+  "tAgi": "2027-10-07T01:39:07.775Z",
   "progress": 77.1625,
   "band": {
-    "earlyP10": "2026-11-30T14:57:25.715Z",
-    "lateP90": "2028-10-08T00:22:55.204Z",
-    "likelyEarly": "2027-04-09T03:39:07.204Z",
-    "likelyLate": "2028-04-08T09:28:19.204Z"
+    "earlyP10": "2026-11-30T19:05:58.275Z",
+    "lateP90": "2028-10-06T07:28:19.775Z",
+    "likelyEarly": "2027-04-07T10:44:31.775Z",
+    "likelyLate": "2028-04-06T16:33:43.775Z"
   },
-  "anchor": "2028-05-16T07:25:58.018Z",
-  "deltaMonths": -7.245694,
+  "anchor": "2028-05-16T07:44:20.747Z",
+  "deltaMonths": -7.302117,
   "movers": [
     {
       "factorId": "frontier-benchmark-saturation",
@@ -80,16 +80,16 @@
       "citation": "https://www.bis.gov/"
     },
     {
+      "factorId": "research-velocity",
+      "contributionMonths": -0.554086,
+      "rationale": "Research velocity is moderate at 0.42 — a tailwind pulling the date sooner.",
+      "citation": "https://arxiv.org/list/cs.AI/recent"
+    },
+    {
       "factorId": "public-backlash-pressure",
       "contributionMonths": 0.522658,
       "rationale": "Public backlash pressure is moderate at 0.45 — a headwind pushing the date later.",
       "citation": "https://www.pewresearch.org/topic/science/science-issues/artificial-intelligence/"
-    },
-    {
-      "factorId": "research-velocity",
-      "contributionMonths": -0.476619,
-      "rationale": "Research velocity is running low at 0.36 — a tailwind pulling the date sooner.",
-      "citation": "https://arxiv.org/list/cs.AI/recent"
     },
     {
       "factorId": "robotics-embodiment",
@@ -99,7 +99,7 @@
     },
     {
       "factorId": "macro-headwinds",
-      "contributionMonths": 0.356589,
+      "contributionMonths": 0.357441,
       "rationale": "Macro & bubble risk is running low at 0.21 — a headwind pushing the date later.",
       "citation": "https://fred.stlouisfed.org/series/RECPROUSM156N"
     },
@@ -111,7 +111,7 @@
     },
     {
       "factorId": "capital-formation",
-      "contributionMonths": -0.219696,
+      "contributionMonths": -0.221904,
       "rationale": "AI capital formation is running low at 0.20 — a tailwind pulling the date sooner.",
       "citation": "https://hai.stanford.edu/ai-index/2025-ai-index-report"
     },
@@ -123,8 +123,8 @@
     },
     {
       "factorId": "frontier-release-cadence",
-      "contributionMonths": -0.0308,
-      "rationale": "Frontier release cadence is running low at 0.02 — a tailwind pulling the date sooner.",
+      "contributionMonths": -0.0084,
+      "rationale": "Frontier release cadence is running low at 0.01 — a tailwind pulling the date sooner.",
       "citation": "https://epoch.ai/data/notable-ai-models"
     }
   ]
