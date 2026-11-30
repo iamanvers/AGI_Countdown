@@ -1,5 +1,5 @@
 {
-  "ts": "2026-11-30T19:05:58.275Z",
+  "ts": "2026-11-30T19:38:44.332Z",
   "smoothingAlpha": 0.5,
   "formula": "T_AGI = Anchor + Δfactors",
   "definitions": [
@@ -215,23 +215,23 @@
       "weight": 3,
       "normalization": "zscore",
       "reading": {
-        "normalized": 0.422,
-        "level": 0.537,
+        "normalized": 0.483,
+        "level": 0.542,
         "confidence": 0.673,
         "citation": "https://arxiv.org/list/cs.AI/recent",
         "rolling": {
           "applied": true,
           "method": "zscore",
           "sampleSize": 181,
-          "zScore": -0.315,
-          "percentile": 0.459,
+          "zScore": -0.066,
+          "percentile": 0.624,
           "volatility": 0.017
         }
       },
       "contributionMonths": {
-        "weak-agi": -0.554,
-        "transformative-ai": -0.384,
-        "strong-agi": -0.511
+        "weak-agi": -0.634,
+        "transformative-ai": -0.439,
+        "strong-agi": -0.585
       },
       "sources": [
         {
@@ -261,7 +261,7 @@
       "weight": 5,
       "normalization": "momentum-01",
       "reading": {
-        "normalized": 0.028,
+        "normalized": 0.022,
         "level": 0.77,
         "confidence": 0.68,
         "citation": "https://openrouter.ai/rankings",
@@ -269,15 +269,15 @@
           "applied": true,
           "method": "momentum-01",
           "sampleSize": 181,
-          "zScore": -2.155,
-          "percentile": 0.028,
+          "zScore": -1.868,
+          "percentile": 0.022,
           "volatility": 0
         }
       },
       "contributionMonths": {
-        "weak-agi": -0.057,
-        "transformative-ai": -0.071,
-        "strong-agi": -0.033
+        "weak-agi": -0.045,
+        "transformative-ai": -0.056,
+        "strong-agi": -0.026
       },
       "sources": [
         {
@@ -697,7 +697,7 @@
       "weight": 4,
       "normalization": "log-zscore",
       "reading": {
-        "normalized": 0.201,
+        "normalized": 0.202,
         "level": 0.46,
         "confidence": 0.69,
         "citation": "https://hai.stanford.edu/ai-index/2025-ai-index-report",
@@ -705,15 +705,15 @@
           "applied": true,
           "method": "log-zscore",
           "sampleSize": 181,
-          "zScore": -1.383,
+          "zScore": -1.374,
           "percentile": 0.006,
           "volatility": 0.039
         }
       },
       "contributionMonths": {
-        "weak-agi": -0.222,
-        "transformative-ai": -0.388,
-        "strong-agi": -0.277
+        "weak-agi": -0.223,
+        "transformative-ai": -0.39,
+        "strong-agi": -0.279
       },
       "sources": [
         {
@@ -738,7 +738,7 @@
       "weight": 3,
       "normalization": "zscore",
       "reading": {
-        "normalized": 0.21,
+        "normalized": 0.211,
         "level": 0.164,
         "confidence": 0.65,
         "citation": "https://fred.stlouisfed.org/series/RECPROUSM156N",
@@ -746,15 +746,15 @@
           "applied": true,
           "method": "zscore",
           "sampleSize": 181,
-          "zScore": -1.326,
+          "zScore": -1.321,
           "percentile": 0.006,
           "volatility": 0
         }
       },
       "contributionMonths": {
-        "weak-agi": 0.357,
-        "transformative-ai": 0.626,
-        "strong-agi": 0.447
+        "weak-agi": 0.358,
+        "transformative-ai": 0.627,
+        "strong-agi": 0.448
       },
       "sources": [
         {
@@ -823,7 +823,7 @@
           "applied": true,
           "method": "momentum-01",
           "sampleSize": 181,
-          "zScore": -1.778,
+          "zScore": -1.774,
           "percentile": 0.006,
           "volatility": 0.007
         }
