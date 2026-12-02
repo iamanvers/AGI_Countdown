@@ -1,17 +1,17 @@
 {
-  "runId": "refresh-hourly-20261202T012710892Z-transformative-ai",
-  "ts": "2026-12-02T01:27:10.892Z",
+  "runId": "refresh-daily-20261202T021835556Z-transformative-ai",
+  "ts": "2026-12-02T02:18:35.556Z",
   "definition": "transformative-ai",
-  "tAgi": "2031-08-03T18:40:51.801Z",
+  "tAgi": "2031-07-28T22:41:08.869Z",
   "progress": 42.372,
   "band": {
-    "earlyP10": "2028-10-14T08:18:16.743Z",
-    "lateP90": "2034-05-23T05:03:26.859Z",
-    "likelyEarly": "2030-03-10T01:29:34.272Z",
-    "likelyLate": "2032-12-27T11:52:09.330Z"
+    "earlyP10": "2028-10-12T00:48:41.968Z",
+    "lateP90": "2034-05-13T20:33:35.770Z",
+    "likelyEarly": "2030-03-05T23:44:55.418Z",
+    "likelyLate": "2032-12-19T21:37:22.320Z"
   },
   "anchor": "2032-01-01T00:00:00.000Z",
-  "deltaMonths": -4.935514,
+  "deltaMonths": -5.127161,
   "movers": [
     {
       "factorId": "training-compute-growth",
@@ -80,8 +80,14 @@
       "citation": "https://www.pewresearch.org/topic/science/science-issues/artificial-intelligence/"
     },
     {
+      "factorId": "research-velocity",
+      "contributionMonths": -0.633312,
+      "rationale": "Research velocity is running high at 0.73 — a tailwind pulling the date sooner.",
+      "citation": "https://www.semanticscholar.org/"
+    },
+    {
       "factorId": "macro-headwinds",
-      "contributionMonths": 0.628493,
+      "contributionMonths": 0.629974,
       "rationale": "Macro & bubble risk is running low at 0.21 — a headwind pushing the date later.",
       "citation": "https://fred.stlouisfed.org/series/RECPROUSM156N"
     },
@@ -98,15 +104,9 @@
       "citation": "https://www.aisi.gov.uk/"
     },
     {
-      "factorId": "research-velocity",
-      "contributionMonths": -0.43632,
-      "rationale": "Research velocity is moderate at 0.48 — a tailwind pulling the date sooner.",
-      "citation": "https://arxiv.org/list/cs.AI/recent"
-    },
-    {
       "factorId": "capital-formation",
-      "contributionMonths": -0.397992,
-      "rationale": "AI capital formation is running low at 0.21 — a tailwind pulling the date sooner.",
+      "contributionMonths": -0.394128,
+      "rationale": "AI capital formation is running low at 0.20 — a tailwind pulling the date sooner.",
       "citation": "https://hai.stanford.edu/ai-index/2025-ai-index-report"
     },
     {
