@@ -1,17 +1,17 @@
 {
-  "runId": "refresh-daily-20261204T144640244Z-strong-agi",
-  "ts": "2026-12-04T14:46:40.244Z",
+  "runId": "refresh-hourly-20261204T215008471Z-strong-agi",
+  "ts": "2026-12-04T21:50:08.471Z",
   "definition": "strong-agi",
-  "tAgi": "2039-05-18T10:29:43.063Z",
+  "tAgi": "2039-05-16T21:20:44.700Z",
   "progress": 30.96,
   "band": {
-    "earlyP10": "2031-11-27T17:50:20.983Z",
-    "lateP90": "2046-11-06T03:09:05.143Z",
-    "likelyEarly": "2035-08-23T02:10:02.023Z",
-    "likelyLate": "2043-02-10T18:49:24.103Z"
+    "earlyP10": "2031-11-27T07:12:40.734Z",
+    "lateP90": "2046-11-03T11:28:48.666Z",
+    "likelyEarly": "2035-08-22T02:16:42.717Z",
+    "likelyLate": "2043-02-08T16:24:46.683Z"
   },
   "anchor": "2040-01-01T00:00:00.000Z",
-  "deltaMonths": -7.476546,
+  "deltaMonths": -7.527402,
   "movers": [
     {
       "factorId": "training-compute-growth",
@@ -75,8 +75,8 @@
     },
     {
       "factorId": "research-velocity",
-      "contributionMonths": -0.859308,
-      "rationale": "Research velocity is running high at 0.71 — a tailwind pulling the date sooner.",
+      "contributionMonths": -0.850824,
+      "rationale": "Research velocity is running high at 0.70 — a tailwind pulling the date sooner.",
       "citation": "https://arxiv.org/list/cs.AI/recent"
     },
     {
@@ -98,16 +98,16 @@
       "citation": "https://www.aisi.gov.uk/"
     },
     {
+      "factorId": "capital-formation",
+      "contributionMonths": -0.5589,
+      "rationale": "AI capital formation is moderate at 0.41 — a tailwind pulling the date sooner.",
+      "citation": "https://hai.stanford.edu/ai-index/2025-ai-index-report"
+    },
+    {
       "factorId": "labor-automation-exposure",
       "contributionMonths": -0.52479,
       "rationale": "Labor automation exposure is moderate at 0.51 — a tailwind pulling the date sooner.",
       "citation": "https://www.anthropic.com/economic-index"
-    },
-    {
-      "factorId": "capital-formation",
-      "contributionMonths": -0.49956,
-      "rationale": "AI capital formation is running low at 0.36 — a tailwind pulling the date sooner.",
-      "citation": "https://hai.stanford.edu/ai-index/2025-ai-index-report"
     },
     {
       "factorId": "macro-headwinds",

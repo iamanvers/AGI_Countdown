@@ -1,17 +1,17 @@
 {
-  "runId": "refresh-daily-20261204T144640244Z-transformative-ai",
-  "ts": "2026-12-04T14:46:40.244Z",
+  "runId": "refresh-hourly-20261204T215008471Z-transformative-ai",
+  "ts": "2026-12-04T21:50:08.471Z",
   "definition": "transformative-ai",
-  "tAgi": "2031-07-19T11:50:32.806Z",
+  "tAgi": "2031-07-17T03:48:17.101Z",
   "progress": 42.372,
   "band": {
-    "earlyP10": "2028-10-09T18:19:06.148Z",
-    "lateP90": "2034-04-27T05:21:59.464Z",
-    "likelyEarly": "2030-02-28T03:04:49.477Z",
-    "likelyLate": "2032-12-06T20:36:16.135Z"
+    "earlyP10": "2028-10-09T00:07:33.540Z",
+    "lateP90": "2034-04-23T07:29:00.662Z",
+    "likelyEarly": "2030-02-26T13:57:55.320Z",
+    "likelyLate": "2032-12-03T17:38:38.882Z"
   },
   "anchor": "2032-01-01T00:00:00.000Z",
-  "deltaMonths": -5.437699,
+  "deltaMonths": -5.514412,
   "movers": [
     {
       "factorId": "training-compute-growth",
@@ -68,6 +68,12 @@
       "citation": "https://artificialintelligenceact.eu/"
     },
     {
+      "factorId": "capital-formation",
+      "contributionMonths": -0.78246,
+      "rationale": "AI capital formation is moderate at 0.41 — a tailwind pulling the date sooner.",
+      "citation": "https://hai.stanford.edu/ai-index/2025-ai-index-report"
+    },
+    {
       "factorId": "export-control-friction",
       "contributionMonths": 0.742462,
       "rationale": "Export-control friction is moderate at 0.50 — a headwind pushing the date later.",
@@ -80,15 +86,9 @@
       "citation": "https://www.pewresearch.org/topic/science/science-issues/artificial-intelligence/"
     },
     {
-      "factorId": "capital-formation",
-      "contributionMonths": -0.699384,
-      "rationale": "AI capital formation is running low at 0.36 — a tailwind pulling the date sooner.",
-      "citation": "https://hai.stanford.edu/ai-index/2025-ai-index-report"
-    },
-    {
       "factorId": "research-velocity",
-      "contributionMonths": -0.644481,
-      "rationale": "Research velocity is running high at 0.71 — a tailwind pulling the date sooner.",
+      "contributionMonths": -0.638118,
+      "rationale": "Research velocity is running high at 0.70 — a tailwind pulling the date sooner.",
       "citation": "https://arxiv.org/list/cs.AI/recent"
     },
     {
