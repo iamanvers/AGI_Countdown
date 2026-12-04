@@ -1,17 +1,17 @@
 {
-  "runId": "refresh-daily-20261203T071033874Z-transformative-ai",
-  "ts": "2026-12-03T07:10:33.874Z",
+  "runId": "refresh-hourly-20261204T000440645Z-transformative-ai",
+  "ts": "2026-12-04T00:04:40.645Z",
   "definition": "transformative-ai",
-  "tAgi": "2031-07-22T02:15:23.563Z",
+  "tAgi": "2031-07-20T22:37:57.089Z",
   "progress": 42.372,
   "band": {
-    "earlyP10": "2028-10-10T00:20:31.580Z",
-    "lateP90": "2034-05-02T04:10:15.546Z",
-    "likelyEarly": "2030-03-01T13:17:57.572Z",
-    "likelyLate": "2032-12-10T15:12:49.554Z"
+    "earlyP10": "2028-10-09T23:25:20.852Z",
+    "lateP90": "2034-04-29T21:50:33.326Z",
+    "likelyEarly": "2030-02-28T23:01:38.971Z",
+    "likelyLate": "2032-12-08T22:14:15.207Z"
   },
   "anchor": "2032-01-01T00:00:00.000Z",
-  "deltaMonths": -5.352257,
+  "deltaMonths": -5.390073,
   "movers": [
     {
       "factorId": "training-compute-growth",
@@ -68,12 +68,6 @@
       "citation": "https://artificialintelligenceact.eu/"
     },
     {
-      "factorId": "research-velocity",
-      "contributionMonths": -0.743562,
-      "rationale": "Research velocity is running high at 0.82 — a tailwind pulling the date sooner.",
-      "citation": "https://arxiv.org/list/cs.AI/recent"
-    },
-    {
       "factorId": "export-control-friction",
       "contributionMonths": 0.742462,
       "rationale": "Export-control friction is moderate at 0.50 — a headwind pushing the date later.",
@@ -86,22 +80,28 @@
       "citation": "https://www.pewresearch.org/topic/science/science-issues/artificial-intelligence/"
     },
     {
+      "factorId": "research-velocity",
+      "contributionMonths": -0.652662,
+      "rationale": "Research velocity is running high at 0.72 — a tailwind pulling the date sooner.",
+      "citation": "https://arxiv.org/list/cs.AI/recent"
+    },
+    {
       "factorId": "macro-headwinds",
       "contributionMonths": 0.632924,
       "rationale": "Macro & bubble risk is running low at 0.21 — a headwind pushing the date later.",
       "citation": "https://fred.stlouisfed.org/series/RECPROUSM156N"
     },
     {
+      "factorId": "capital-formation",
+      "contributionMonths": -0.61824,
+      "rationale": "AI capital formation is running low at 0.32 — a tailwind pulling the date sooner.",
+      "citation": "https://hai.stanford.edu/ai-index/2025-ai-index-report"
+    },
+    {
       "factorId": "data-availability",
       "contributionMonths": 0.591848,
       "rationale": "Training-data scarcity is moderate at 0.50 — a headwind pushing the date later.",
       "citation": "https://epoch.ai/blog/will-we-run-out-of-data-limits-of-llm-scaling-based-on-human-generated-data"
-    },
-    {
-      "factorId": "capital-formation",
-      "contributionMonths": -0.496524,
-      "rationale": "AI capital formation is running low at 0.26 — a tailwind pulling the date sooner.",
-      "citation": "https://hai.stanford.edu/ai-index/2025-ai-index-report"
     },
     {
       "factorId": "safety-eval-pressure",
@@ -123,7 +123,7 @@
     },
     {
       "factorId": "frontier-release-cadence",
-      "contributionMonths": -0.0238,
+      "contributionMonths": -0.0308,
       "rationale": "Frontier release cadence is running low at 0.02 — a tailwind pulling the date sooner.",
       "citation": "https://epoch.ai/data/notable-ai-models"
     }

@@ -1,17 +1,17 @@
 {
-  "runId": "refresh-daily-20261203T071033874Z-strong-agi",
-  "ts": "2026-12-03T07:10:33.874Z",
+  "runId": "refresh-hourly-20261204T000440645Z-strong-agi",
+  "ts": "2026-12-04T00:04:40.645Z",
   "definition": "strong-agi",
-  "tAgi": "2039-05-18T07:03:27.478Z",
+  "tAgi": "2039-05-19T02:58:14.354Z",
   "progress": 30.96,
   "band": {
-    "earlyP10": "2031-11-26T21:30:22.888Z",
-    "lateP90": "2046-11-06T16:36:32.068Z",
-    "likelyEarly": "2035-08-22T14:16:55.183Z",
-    "likelyLate": "2043-02-10T23:49:59.773Z"
+    "earlyP10": "2031-11-27T15:36:39.991Z",
+    "lateP90": "2046-11-07T14:19:48.717Z",
+    "likelyEarly": "2035-08-23T09:17:27.173Z",
+    "likelyLate": "2043-02-11T20:39:01.535Z"
   },
   "anchor": "2040-01-01T00:00:00.000Z",
-  "deltaMonths": -7.481252,
+  "deltaMonths": -7.453992,
   "movers": [
     {
       "factorId": "training-compute-growth",
@@ -56,12 +56,6 @@
       "citation": "https://investor.nvidia.com/financial-info/financial-reports/"
     },
     {
-      "factorId": "research-velocity",
-      "contributionMonths": -0.991416,
-      "rationale": "Research velocity is running high at 0.82 — a tailwind pulling the date sooner.",
-      "citation": "https://arxiv.org/list/cs.AI/recent"
-    },
-    {
       "factorId": "data-availability",
       "contributionMonths": 0.986414,
       "rationale": "Training-data scarcity is moderate at 0.50 — a headwind pushing the date later.",
@@ -72,6 +66,12 @@
       "contributionMonths": 0.965201,
       "rationale": "Export-control friction is moderate at 0.50 — a headwind pushing the date later.",
       "citation": "https://www.bis.gov/"
+    },
+    {
+      "factorId": "research-velocity",
+      "contributionMonths": -0.870216,
+      "rationale": "Research velocity is running high at 0.72 — a tailwind pulling the date sooner.",
+      "citation": "https://arxiv.org/list/cs.AI/recent"
     },
     {
       "factorId": "policy-friction",
@@ -111,21 +111,21 @@
     },
     {
       "factorId": "capital-formation",
-      "contributionMonths": -0.35466,
-      "rationale": "AI capital formation is running low at 0.26 — a tailwind pulling the date sooner.",
+      "contributionMonths": -0.4416,
+      "rationale": "AI capital formation is running low at 0.32 — a tailwind pulling the date sooner.",
       "citation": "https://hai.stanford.edu/ai-index/2025-ai-index-report"
+    },
+    {
+      "factorId": "frontier-release-cadence",
+      "contributionMonths": -0.0308,
+      "rationale": "Frontier release cadence is running low at 0.02 — a tailwind pulling the date sooner.",
+      "citation": "https://epoch.ai/data/notable-ai-models"
     },
     {
       "factorId": "adoption-usage",
       "contributionMonths": -0.02618,
       "rationale": "Adoption and usage is running low at 0.02 — a tailwind pulling the date sooner.",
       "citation": "https://openrouter.ai/rankings"
-    },
-    {
-      "factorId": "frontier-release-cadence",
-      "contributionMonths": -0.0238,
-      "rationale": "Frontier release cadence is running low at 0.02 — a tailwind pulling the date sooner.",
-      "citation": "https://epoch.ai/data/notable-ai-models"
     }
   ]
 }
