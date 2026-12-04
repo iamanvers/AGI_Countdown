@@ -1,17 +1,17 @@
 {
-  "runId": "refresh-hourly-20261204T132419046Z-weak-agi",
-  "ts": "2026-12-04T13:24:19.046Z",
+  "runId": "refresh-daily-20261204T144640244Z-weak-agi",
+  "ts": "2026-12-04T14:46:40.244Z",
   "definition": "weak-agi",
-  "tAgi": "2027-09-21T20:26:13.051Z",
+  "tAgi": "2027-09-20T19:27:00.649Z",
   "progress": 77.0875,
   "band": {
-    "earlyP10": "2026-12-04T13:24:19.046Z",
-    "lateP90": "2028-09-21T02:15:25.051Z",
-    "likelyEarly": "2027-03-23T05:31:37.051Z",
-    "likelyLate": "2028-03-22T11:20:49.051Z"
+    "earlyP10": "2026-12-04T14:46:40.244Z",
+    "lateP90": "2028-09-20T01:16:12.649Z",
+    "likelyEarly": "2027-03-22T04:32:24.649Z",
+    "likelyLate": "2028-03-21T10:21:36.649Z"
   },
-  "anchor": "2028-05-16T09:26:36.920Z",
-  "deltaMonths": -7.804413,
+  "anchor": "2028-05-16T09:23:20.379Z",
+  "deltaMonths": -7.838544,
   "movers": [
     {
       "factorId": "frontier-benchmark-saturation",
@@ -39,8 +39,8 @@
     },
     {
       "factorId": "research-velocity",
-      "contributionMonths": -0.940108,
-      "rationale": "Research velocity is running high at 0.72 — a tailwind pulling the date sooner.",
+      "contributionMonths": -0.930917,
+      "rationale": "Research velocity is running high at 0.71 — a tailwind pulling the date sooner.",
       "citation": "https://arxiv.org/list/cs.AI/recent"
     },
     {
@@ -98,16 +98,16 @@
       "citation": "https://ifr.org/worldrobotics/"
     },
     {
-      "factorId": "macro-headwinds",
-      "contributionMonths": 0.362511,
-      "rationale": "Macro & bubble risk is running low at 0.22 — a headwind pushing the date later.",
-      "citation": "https://fred.stlouisfed.org/series/RECPROUSM156N"
+      "factorId": "capital-formation",
+      "contributionMonths": -0.399648,
+      "rationale": "AI capital formation is running low at 0.36 — a tailwind pulling the date sooner.",
+      "citation": "https://hai.stanford.edu/ai-index/2025-ai-index-report"
     },
     {
-      "factorId": "capital-formation",
-      "contributionMonths": -0.355488,
-      "rationale": "AI capital formation is running low at 0.32 — a tailwind pulling the date sooner.",
-      "citation": "https://hai.stanford.edu/ai-index/2025-ai-index-report"
+      "factorId": "macro-headwinds",
+      "contributionMonths": 0.363349,
+      "rationale": "Macro & bubble risk is running low at 0.22 — a headwind pushing the date later.",
+      "citation": "https://fred.stlouisfed.org/series/RECPROUSM156N"
     },
     {
       "factorId": "safety-eval-pressure",
