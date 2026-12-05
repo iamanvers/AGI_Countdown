@@ -1,17 +1,17 @@
 {
-  "runId": "refresh-daily-20261205T153417647Z-strong-agi",
-  "ts": "2026-12-05T15:34:17.647Z",
+  "runId": "refresh-hourly-20261205T210932591Z-strong-agi",
+  "ts": "2026-12-05T21:09:32.591Z",
   "definition": "strong-agi",
-  "tAgi": "2039-05-15T17:09:07.023Z",
+  "tAgi": "2039-05-14T12:40:18.486Z",
   "progress": 30.96,
   "band": {
-    "earlyP10": "2031-11-27T06:34:24.415Z",
-    "lateP90": "2046-11-01T03:43:49.631Z",
-    "likelyEarly": "2035-08-21T11:51:45.719Z",
-    "likelyLate": "2043-02-06T22:26:28.327Z"
+    "earlyP10": "2031-11-26T22:31:56.450Z",
+    "lateP90": "2046-10-30T02:48:40.522Z",
+    "likelyEarly": "2035-08-20T17:36:07.468Z",
+    "likelyLate": "2043-02-05T07:44:29.504Z"
   },
   "anchor": "2040-01-01T00:00:00.000Z",
-  "deltaMonths": -7.565998,
+  "deltaMonths": -7.604986,
   "movers": [
     {
       "factorId": "training-compute-growth",
@@ -75,9 +75,15 @@
     },
     {
       "factorId": "research-velocity",
-      "contributionMonths": -0.816888,
-      "rationale": "Research velocity is running high at 0.67 — a tailwind pulling the date sooner.",
+      "contributionMonths": -0.785376,
+      "rationale": "Research velocity is moderate at 0.65 — a tailwind pulling the date sooner.",
       "citation": "https://arxiv.org/list/cs.AI/recent"
+    },
+    {
+      "factorId": "capital-formation",
+      "contributionMonths": -0.68862,
+      "rationale": "AI capital formation is moderate at 0.50 — a tailwind pulling the date sooner.",
+      "citation": "https://hai.stanford.edu/ai-index/2025-ai-index-report"
     },
     {
       "factorId": "public-backlash-pressure",
@@ -90,12 +96,6 @@
       "contributionMonths": -0.648,
       "rationale": "Robotics & embodiment is moderate at 0.48 — a tailwind pulling the date sooner.",
       "citation": "https://ifr.org/worldrobotics/"
-    },
-    {
-      "factorId": "capital-formation",
-      "contributionMonths": -0.62652,
-      "rationale": "AI capital formation is moderate at 0.45 — a tailwind pulling the date sooner.",
-      "citation": "https://hai.stanford.edu/ai-index/2025-ai-index-report"
     },
     {
       "factorId": "safety-eval-pressure",
@@ -123,8 +123,8 @@
     },
     {
       "factorId": "frontier-release-cadence",
-      "contributionMonths": -0.0154,
-      "rationale": "Frontier release cadence is running low at 0.01 — a tailwind pulling the date sooner.",
+      "contributionMonths": -0.0238,
+      "rationale": "Frontier release cadence is running low at 0.02 — a tailwind pulling the date sooner.",
       "citation": "https://epoch.ai/data/notable-ai-models"
     }
   ]

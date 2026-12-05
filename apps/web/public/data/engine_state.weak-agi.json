@@ -1,17 +1,17 @@
 {
-  "runId": "refresh-daily-20261205T153417647Z-weak-agi",
-  "ts": "2026-12-05T15:34:17.647Z",
+  "runId": "refresh-hourly-20261205T210932591Z-weak-agi",
+  "ts": "2026-12-05T21:09:32.591Z",
   "definition": "weak-agi",
-  "tAgi": "2027-09-19T16:01:40.546Z",
+  "tAgi": "2027-09-18T22:08:06.151Z",
   "progress": 77.0875,
   "band": {
-    "earlyP10": "2026-12-05T15:34:17.647Z",
-    "lateP90": "2028-09-18T21:50:52.546Z",
-    "likelyEarly": "2027-03-21T01:07:04.546Z",
-    "likelyLate": "2028-03-20T06:56:16.546Z"
+    "earlyP10": "2026-12-05T21:09:32.591Z",
+    "lateP90": "2028-09-18T03:57:18.151Z",
+    "likelyEarly": "2027-03-20T07:13:30.151Z",
+    "likelyLate": "2028-03-19T13:02:42.151Z"
   },
-  "anchor": "2028-05-17T02:29:02.257Z",
-  "deltaMonths": -7.899486,
+  "anchor": "2028-05-17T02:04:49.240Z",
+  "deltaMonths": -7.923428,
   "movers": [
     {
       "factorId": "frontier-benchmark-saturation",
@@ -44,16 +44,16 @@
       "citation": "https://investor.nvidia.com/financial-info/financial-reports/"
     },
     {
-      "factorId": "research-velocity",
-      "contributionMonths": -0.884962,
-      "rationale": "Research velocity is running high at 0.67 — a tailwind pulling the date sooner.",
-      "citation": "https://arxiv.org/list/cs.AI/recent"
-    },
-    {
       "factorId": "hardware-supply",
       "contributionMonths": -0.8736,
       "rationale": "Hardware supply is running high at 0.70 — a tailwind pulling the date sooner.",
       "citation": "https://investor.tsmc.com/english"
+    },
+    {
+      "factorId": "research-velocity",
+      "contributionMonths": -0.850824,
+      "rationale": "Research velocity is moderate at 0.65 — a tailwind pulling the date sooner.",
+      "citation": "https://arxiv.org/list/cs.AI/recent"
     },
     {
       "factorId": "energy-headroom",
@@ -86,16 +86,16 @@
       "citation": "https://www.bis.gov/"
     },
     {
+      "factorId": "capital-formation",
+      "contributionMonths": -0.550896,
+      "rationale": "AI capital formation is moderate at 0.50 — a tailwind pulling the date sooner.",
+      "citation": "https://hai.stanford.edu/ai-index/2025-ai-index-report"
+    },
+    {
       "factorId": "public-backlash-pressure",
       "contributionMonths": 0.522658,
       "rationale": "Public backlash pressure is moderate at 0.45 — a headwind pushing the date later.",
       "citation": "https://www.pewresearch.org/topic/science/science-issues/artificial-intelligence/"
-    },
-    {
-      "factorId": "capital-formation",
-      "contributionMonths": -0.501216,
-      "rationale": "AI capital formation is moderate at 0.45 — a tailwind pulling the date sooner.",
-      "citation": "https://hai.stanford.edu/ai-index/2025-ai-index-report"
     },
     {
       "factorId": "robotics-embodiment",
@@ -123,8 +123,8 @@
     },
     {
       "factorId": "frontier-release-cadence",
-      "contributionMonths": -0.0154,
-      "rationale": "Frontier release cadence is running low at 0.01 — a tailwind pulling the date sooner.",
+      "contributionMonths": -0.0238,
+      "rationale": "Frontier release cadence is running low at 0.02 — a tailwind pulling the date sooner.",
       "citation": "https://epoch.ai/data/notable-ai-models"
     }
   ]
