@@ -1,17 +1,17 @@
 {
-  "runId": "refresh-hourly-20261205T125928296Z-weak-agi",
-  "ts": "2026-12-05T12:59:28.296Z",
+  "runId": "refresh-daily-20261205T153417647Z-weak-agi",
+  "ts": "2026-12-05T15:34:17.647Z",
   "definition": "weak-agi",
-  "tAgi": "2027-09-20T08:08:51.786Z",
+  "tAgi": "2027-09-19T16:01:40.546Z",
   "progress": 77.0875,
   "band": {
-    "earlyP10": "2026-12-05T12:59:28.296Z",
-    "lateP90": "2028-09-19T13:58:03.786Z",
-    "likelyEarly": "2027-03-21T17:14:15.786Z",
-    "likelyLate": "2028-03-20T23:03:27.786Z"
+    "earlyP10": "2026-12-05T15:34:17.647Z",
+    "lateP90": "2028-09-18T21:50:52.546Z",
+    "likelyEarly": "2027-03-21T01:07:04.546Z",
+    "likelyLate": "2028-03-20T06:56:16.546Z"
   },
-  "anchor": "2028-05-17T01:38:04.497Z",
-  "deltaMonths": -7.876256,
+  "anchor": "2028-05-17T02:29:02.257Z",
+  "deltaMonths": -7.899486,
   "movers": [
     {
       "factorId": "frontier-benchmark-saturation",
@@ -38,16 +38,16 @@
       "citation": "https://aiindex.stanford.edu/report/"
     },
     {
-      "factorId": "research-velocity",
-      "contributionMonths": -0.916474,
-      "rationale": "Research velocity is running high at 0.70 — a tailwind pulling the date sooner.",
-      "citation": "https://arxiv.org/list/cs.AI/recent"
-    },
-    {
       "factorId": "datacenter-capex",
       "contributionMonths": -0.900123,
       "rationale": "Datacenter capex is running high at 0.74 — a tailwind pulling the date sooner.",
       "citation": "https://investor.nvidia.com/financial-info/financial-reports/"
+    },
+    {
+      "factorId": "research-velocity",
+      "contributionMonths": -0.884962,
+      "rationale": "Research velocity is running high at 0.67 — a tailwind pulling the date sooner.",
+      "citation": "https://arxiv.org/list/cs.AI/recent"
     },
     {
       "factorId": "hardware-supply",
@@ -92,20 +92,20 @@
       "citation": "https://www.pewresearch.org/topic/science/science-issues/artificial-intelligence/"
     },
     {
+      "factorId": "capital-formation",
+      "contributionMonths": -0.501216,
+      "rationale": "AI capital formation is moderate at 0.45 — a tailwind pulling the date sooner.",
+      "citation": "https://hai.stanford.edu/ai-index/2025-ai-index-report"
+    },
+    {
       "factorId": "robotics-embodiment",
       "contributionMonths": -0.4752,
       "rationale": "Robotics & embodiment is moderate at 0.48 — a tailwind pulling the date sooner.",
       "citation": "https://ifr.org/worldrobotics/"
     },
     {
-      "factorId": "capital-formation",
-      "contributionMonths": -0.45264,
-      "rationale": "AI capital formation is moderate at 0.41 — a tailwind pulling the date sooner.",
-      "citation": "https://hai.stanford.edu/ai-index/2025-ai-index-report"
-    },
-    {
       "factorId": "macro-headwinds",
-      "contributionMonths": 0.364186,
+      "contributionMonths": 0.36502,
       "rationale": "Macro & bubble risk is running low at 0.22 — a headwind pushing the date later.",
       "citation": "https://fred.stlouisfed.org/series/RECPROUSM156N"
     },
@@ -123,7 +123,7 @@
     },
     {
       "factorId": "frontier-release-cadence",
-      "contributionMonths": -0.0084,
+      "contributionMonths": -0.0154,
       "rationale": "Frontier release cadence is running low at 0.01 — a tailwind pulling the date sooner.",
       "citation": "https://epoch.ai/data/notable-ai-models"
     }

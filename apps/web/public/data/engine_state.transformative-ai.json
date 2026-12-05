@@ -1,17 +1,17 @@
 {
-  "runId": "refresh-hourly-20261205T125928296Z-transformative-ai",
-  "ts": "2026-12-05T12:59:28.296Z",
+  "runId": "refresh-daily-20261205T153417647Z-transformative-ai",
+  "ts": "2026-12-05T15:34:17.647Z",
   "definition": "transformative-ai",
-  "tAgi": "2031-07-17T00:28:25.459Z",
+  "tAgi": "2031-07-14T22:15:57.757Z",
   "progress": 42.372,
   "band": {
-    "earlyP10": "2028-10-09T07:53:19.978Z",
-    "lateP90": "2034-04-22T17:03:30.940Z",
-    "likelyEarly": "2030-02-26T16:10:52.719Z",
-    "likelyLate": "2032-12-03T08:45:58.199Z"
+    "earlyP10": "2028-10-08T13:20:32.438Z",
+    "lateP90": "2034-04-19T07:11:23.076Z",
+    "likelyEarly": "2030-02-25T05:48:15.098Z",
+    "likelyLate": "2032-11-30T14:43:40.416Z"
   },
   "anchor": "2032-01-01T00:00:00.000Z",
-  "deltaMonths": -5.518972,
+  "deltaMonths": -5.587704,
   "movers": [
     {
       "factorId": "training-compute-growth",
@@ -62,16 +62,16 @@
       "citation": "https://aiindex.stanford.edu/report/"
     },
     {
+      "factorId": "capital-formation",
+      "contributionMonths": -0.877128,
+      "rationale": "AI capital formation is moderate at 0.45 — a tailwind pulling the date sooner.",
+      "citation": "https://hai.stanford.edu/ai-index/2025-ai-index-report"
+    },
+    {
       "factorId": "policy-friction",
       "contributionMonths": 0.864153,
       "rationale": "Policy friction is running low at 0.38 — a headwind pushing the date later.",
       "citation": "https://artificialintelligenceact.eu/"
-    },
-    {
-      "factorId": "capital-formation",
-      "contributionMonths": -0.79212,
-      "rationale": "AI capital formation is moderate at 0.41 — a tailwind pulling the date sooner.",
-      "citation": "https://hai.stanford.edu/ai-index/2025-ai-index-report"
     },
     {
       "factorId": "export-control-friction",
@@ -87,14 +87,14 @@
     },
     {
       "factorId": "macro-headwinds",
-      "contributionMonths": 0.637325,
+      "contributionMonths": 0.638785,
       "rationale": "Macro & bubble risk is running low at 0.22 — a headwind pushing the date later.",
       "citation": "https://fred.stlouisfed.org/series/RECPROUSM156N"
     },
     {
       "factorId": "research-velocity",
-      "contributionMonths": -0.634482,
-      "rationale": "Research velocity is running high at 0.70 — a tailwind pulling the date sooner.",
+      "contributionMonths": -0.612666,
+      "rationale": "Research velocity is running high at 0.67 — a tailwind pulling the date sooner.",
       "citation": "https://arxiv.org/list/cs.AI/recent"
     },
     {
@@ -123,7 +123,7 @@
     },
     {
       "factorId": "frontier-release-cadence",
-      "contributionMonths": -0.0084,
+      "contributionMonths": -0.0154,
       "rationale": "Frontier release cadence is running low at 0.01 — a tailwind pulling the date sooner.",
       "citation": "https://epoch.ai/data/notable-ai-models"
     }
