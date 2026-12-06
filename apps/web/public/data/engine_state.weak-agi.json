@@ -1,17 +1,17 @@
 {
-  "runId": "refresh-hourly-20261206T112856682Z-weak-agi",
-  "ts": "2026-12-06T11:28:56.682Z",
+  "runId": "refresh-daily-20261206T153705346Z-weak-agi",
+  "ts": "2026-12-06T15:37:05.346Z",
   "definition": "weak-agi",
-  "tAgi": "2027-09-19T09:28:30.614Z",
+  "tAgi": "2027-09-20T07:59:35.164Z",
   "progress": 77.0875,
   "band": {
-    "earlyP10": "2026-12-06T11:28:56.682Z",
-    "lateP90": "2028-09-18T15:17:42.614Z",
-    "likelyEarly": "2027-03-20T18:33:54.614Z",
-    "likelyLate": "2028-03-20T00:23:06.614Z"
+    "earlyP10": "2026-12-06T15:37:05.346Z",
+    "lateP90": "2028-09-19T13:48:47.164Z",
+    "likelyEarly": "2027-03-21T17:04:59.164Z",
+    "likelyLate": "2028-03-20T22:54:11.164Z"
   },
   "anchor": "2028-05-17T02:33:55.678Z",
-  "deltaMonths": -7.908568,
+  "deltaMonths": -7.877742,
   "movers": [
     {
       "factorId": "frontier-benchmark-saturation",
@@ -50,16 +50,16 @@
       "citation": "https://investor.tsmc.com/english"
     },
     {
-      "factorId": "research-velocity",
-      "contributionMonths": -0.845572,
-      "rationale": "Research velocity is moderate at 0.64 — a tailwind pulling the date sooner.",
-      "citation": "https://arxiv.org/list/cs.AI/recent"
-    },
-    {
       "factorId": "energy-headroom",
       "contributionMonths": 0.845234,
       "rationale": "Energy & grid constraints is moderate at 0.45 — a headwind pushing the date later.",
       "citation": "https://www.iea.org/reports/electricity-2025"
+    },
+    {
+      "factorId": "research-velocity",
+      "contributionMonths": -0.811434,
+      "rationale": "Research velocity is moderate at 0.62 — a tailwind pulling the date sooner.",
+      "citation": "https://arxiv.org/list/cs.AI/recent"
     },
     {
       "factorId": "data-availability",
@@ -87,7 +87,7 @@
     },
     {
       "factorId": "capital-formation",
-      "contributionMonths": -0.55752,
+      "contributionMonths": -0.560832,
       "rationale": "AI capital formation is moderate at 0.51 — a tailwind pulling the date sooner.",
       "citation": "https://hai.stanford.edu/ai-index/2025-ai-index-report"
     },

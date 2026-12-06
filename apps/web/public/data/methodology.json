@@ -1,5 +1,5 @@
 {
-  "ts": "2026-12-06T11:28:56.682Z",
+  "ts": "2026-12-06T15:37:05.346Z",
   "smoothingAlpha": 0.5,
   "formula": "T_AGI = Anchor + Δfactors",
   "definitions": [
@@ -215,23 +215,23 @@
       "weight": 3,
       "normalization": "zscore",
       "reading": {
-        "normalized": 0.644,
-        "level": 0.556,
+        "normalized": 0.618,
+        "level": 0.554,
         "confidence": 0.673,
         "citation": "https://arxiv.org/list/cs.AI/recent",
         "rolling": {
           "applied": true,
           "method": "zscore",
           "sampleSize": 181,
-          "zScore": 0.593,
-          "percentile": 0.785,
+          "zScore": 0.48,
+          "percentile": 0.779,
           "volatility": 0.017
         }
       },
       "contributionMonths": {
-        "weak-agi": -0.846,
-        "transformative-ai": -0.585,
-        "strong-agi": -0.781
+        "weak-agi": -0.811,
+        "transformative-ai": -0.562,
+        "strong-agi": -0.749
       },
       "sources": [
         {
@@ -269,7 +269,7 @@
           "applied": true,
           "method": "momentum-01",
           "sampleSize": 181,
-          "zScore": -0.853,
+          "zScore": -0.804,
           "percentile": 0.022,
           "volatility": 0
         }
@@ -697,7 +697,7 @@
       "weight": 4,
       "normalization": "log-zscore",
       "reading": {
-        "normalized": 0.505,
+        "normalized": 0.508,
         "level": 0.506,
         "confidence": 0.69,
         "citation": "https://hai.stanford.edu/ai-index/2025-ai-index-report",
@@ -705,15 +705,15 @@
           "applied": true,
           "method": "log-zscore",
           "sampleSize": 181,
-          "zScore": 0.02,
-          "percentile": 0.646,
+          "zScore": 0.033,
+          "percentile": 0.652,
           "volatility": 0.034
         }
       },
       "contributionMonths": {
-        "weak-agi": -0.558,
-        "transformative-ai": -0.976,
-        "strong-agi": -0.697
+        "weak-agi": -0.561,
+        "transformative-ai": -0.981,
+        "strong-agi": -0.701
       },
       "sources": [
         {
@@ -746,7 +746,7 @@
           "applied": true,
           "method": "zscore",
           "sampleSize": 181,
-          "zScore": -1.265,
+          "zScore": -1.264,
           "percentile": 0.006,
           "volatility": 0
         }
@@ -823,7 +823,7 @@
           "applied": true,
           "method": "momentum-01",
           "sampleSize": 181,
-          "zScore": -1.721,
+          "zScore": -1.718,
           "percentile": 0.006,
           "volatility": 0.007
         }
