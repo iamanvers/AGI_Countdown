@@ -1,17 +1,17 @@
 {
-  "runId": "refresh-hourly-20261207T014548546Z-strong-agi",
-  "ts": "2026-12-07T01:45:48.546Z",
+  "runId": "refresh-hourly-20261207T110357941Z-strong-agi",
+  "ts": "2026-12-07T11:03:57.941Z",
   "definition": "strong-agi",
-  "tAgi": "2039-05-16T08:14:03.389Z",
+  "tAgi": "2039-05-15T23:12:40.767Z",
   "progress": 30.96,
   "band": {
-    "earlyP10": "2031-11-28T09:07:21.385Z",
-    "lateP90": "2046-11-01T07:20:45.393Z",
-    "likelyEarly": "2035-08-22T08:40:42.387Z",
-    "likelyLate": "2043-02-07T07:47:24.391Z"
+    "earlyP10": "2031-11-28T11:05:47.983Z",
+    "lateP90": "2046-10-31T11:19:33.551Z",
+    "likelyEarly": "2035-08-22T05:09:14.375Z",
+    "likelyLate": "2043-02-06T17:16:07.159Z"
   },
   "anchor": "2040-01-01T00:00:00.000Z",
-  "deltaMonths": -7.545351,
+  "deltaMonths": -7.557703,
   "movers": [
     {
       "factorId": "training-compute-growth",
@@ -75,13 +75,13 @@
     },
     {
       "factorId": "research-velocity",
-      "contributionMonths": -0.72114,
-      "rationale": "Research velocity is moderate at 0.59 — a tailwind pulling the date sooner.",
+      "contributionMonths": -0.722352,
+      "rationale": "Research velocity is moderate at 0.60 — a tailwind pulling the date sooner.",
       "citation": "https://arxiv.org/list/cs.AI/recent"
     },
     {
       "factorId": "capital-formation",
-      "contributionMonths": -0.7107,
+      "contributionMonths": -0.71484,
       "rationale": "AI capital formation is moderate at 0.52 — a tailwind pulling the date sooner.",
       "citation": "https://hai.stanford.edu/ai-index/2025-ai-index-report"
     },
@@ -123,7 +123,7 @@
     },
     {
       "factorId": "frontier-release-cadence",
-      "contributionMonths": -0.0084,
+      "contributionMonths": -0.0154,
       "rationale": "Frontier release cadence is running low at 0.01 — a tailwind pulling the date sooner.",
       "citation": "https://epoch.ai/data/notable-ai-models"
     }
