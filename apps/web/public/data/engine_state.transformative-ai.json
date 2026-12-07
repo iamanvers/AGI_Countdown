@@ -1,17 +1,17 @@
 {
-  "runId": "refresh-hourly-20261207T110357941Z-transformative-ai",
-  "ts": "2026-12-07T11:03:57.941Z",
+  "runId": "refresh-daily-20261207T191134189Z-transformative-ai",
+  "ts": "2026-12-07T19:11:34.189Z",
   "definition": "transformative-ai",
-  "tAgi": "2031-07-13T09:51:41.735Z",
+  "tAgi": "2031-07-12T14:06:43.922Z",
   "progress": 42.372,
   "band": {
-    "earlyP10": "2028-10-09T00:52:57.520Z",
-    "lateP90": "2034-04-15T18:50:25.950Z",
-    "likelyEarly": "2030-02-24T17:22:19.627Z",
-    "likelyLate": "2032-11-28T02:21:03.843Z"
+    "earlyP10": "2028-10-08T21:51:24.518Z",
+    "lateP90": "2034-04-14T06:22:03.326Z",
+    "likelyEarly": "2030-02-24T05:59:04.220Z",
+    "likelyLate": "2032-11-26T22:14:23.624Z"
   },
   "anchor": "2032-01-01T00:00:00.000Z",
-  "deltaMonths": -5.63754,
+  "deltaMonths": -5.664576,
   "movers": [
     {
       "factorId": "training-compute-growth",
@@ -57,7 +57,7 @@
     },
     {
       "factorId": "capital-formation",
-      "contributionMonths": -1.000776,
+      "contributionMonths": -1.008504,
       "rationale": "AI capital formation is moderate at 0.52 — a tailwind pulling the date sooner.",
       "citation": "https://hai.stanford.edu/ai-index/2025-ai-index-report"
     },
@@ -99,8 +99,8 @@
     },
     {
       "factorId": "research-velocity",
-      "contributionMonths": -0.541764,
-      "rationale": "Research velocity is moderate at 0.60 — a tailwind pulling the date sooner.",
+      "contributionMonths": -0.552672,
+      "rationale": "Research velocity is moderate at 0.61 — a tailwind pulling the date sooner.",
       "citation": "https://arxiv.org/list/cs.AI/recent"
     },
     {
@@ -123,8 +123,8 @@
     },
     {
       "factorId": "frontier-release-cadence",
-      "contributionMonths": -0.0154,
-      "rationale": "Frontier release cadence is running low at 0.01 — a tailwind pulling the date sooner.",
+      "contributionMonths": -0.0238,
+      "rationale": "Frontier release cadence is running low at 0.02 — a tailwind pulling the date sooner.",
       "citation": "https://epoch.ai/data/notable-ai-models"
     }
   ]
