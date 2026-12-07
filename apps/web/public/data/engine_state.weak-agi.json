@@ -1,17 +1,17 @@
 {
-  "runId": "refresh-daily-20261207T191134189Z-weak-agi",
-  "ts": "2026-12-07T19:11:34.189Z",
+  "runId": "refresh-weekly-20261207T200458286Z-weak-agi",
+  "ts": "2026-12-07T20:04:58.286Z",
   "definition": "weak-agi",
-  "tAgi": "2027-09-19T15:08:01.240Z",
+  "tAgi": "2027-10-01T04:26:22.787Z",
   "progress": 77.0875,
   "band": {
-    "earlyP10": "2026-12-07T19:11:34.189Z",
-    "lateP90": "2028-09-18T20:57:13.240Z",
-    "likelyEarly": "2027-03-21T00:13:25.240Z",
-    "likelyLate": "2028-03-20T06:02:37.240Z"
+    "earlyP10": "2026-12-07T20:04:58.286Z",
+    "lateP90": "2028-09-30T10:15:34.787Z",
+    "likelyEarly": "2027-04-01T13:31:46.787Z",
+    "likelyLate": "2028-03-31T19:20:58.787Z"
   },
   "anchor": "2028-05-16T22:02:51.312Z",
-  "deltaMonths": -7.894637,
+  "deltaMonths": -7.515018,
   "movers": [
     {
       "factorId": "frontier-benchmark-saturation",
@@ -57,9 +57,15 @@
     },
     {
       "factorId": "research-velocity",
-      "contributionMonths": -0.798304,
-      "rationale": "Research velocity is moderate at 0.61 — a tailwind pulling the date sooner.",
+      "contributionMonths": -0.812747,
+      "rationale": "Research velocity is moderate at 0.62 — a tailwind pulling the date sooner.",
       "citation": "https://arxiv.org/list/cs.AI/recent"
+    },
+    {
+      "factorId": "macro-headwinds",
+      "contributionMonths": 0.772161,
+      "rationale": "Macro & bubble risk is running high at 0.98 — a headwind pushing the date later.",
+      "citation": "https://fred.stlouisfed.org/series/RECPROUSM156N"
     },
     {
       "factorId": "data-availability",
@@ -87,8 +93,8 @@
     },
     {
       "factorId": "capital-formation",
-      "contributionMonths": -0.576288,
-      "rationale": "AI capital formation is moderate at 0.52 — a tailwind pulling the date sooner.",
+      "contributionMonths": -0.580704,
+      "rationale": "AI capital formation is moderate at 0.53 — a tailwind pulling the date sooner.",
       "citation": "https://hai.stanford.edu/ai-index/2025-ai-index-report"
     },
     {
@@ -104,12 +110,6 @@
       "citation": "https://ifr.org/worldrobotics/"
     },
     {
-      "factorId": "macro-headwinds",
-      "contributionMonths": 0.366683,
-      "rationale": "Macro & bubble risk is running low at 0.22 — a headwind pushing the date later.",
-      "citation": "https://fred.stlouisfed.org/series/RECPROUSM156N"
-    },
-    {
       "factorId": "safety-eval-pressure",
       "contributionMonths": 0.319311,
       "rationale": "Safety-eval pressure is moderate at 0.45 — a headwind pushing the date later.",
@@ -123,7 +123,7 @@
     },
     {
       "factorId": "frontier-release-cadence",
-      "contributionMonths": -0.0238,
+      "contributionMonths": -0.0308,
       "rationale": "Frontier release cadence is running low at 0.02 — a tailwind pulling the date sooner.",
       "citation": "https://epoch.ai/data/notable-ai-models"
     }

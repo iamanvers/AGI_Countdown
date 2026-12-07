@@ -1,17 +1,17 @@
 {
-  "runId": "refresh-daily-20261207T191134189Z-transformative-ai",
-  "ts": "2026-12-07T19:11:34.189Z",
+  "runId": "refresh-weekly-20261207T200458286Z-transformative-ai",
+  "ts": "2026-12-07T20:04:58.286Z",
   "definition": "transformative-ai",
-  "tAgi": "2031-07-12T14:06:43.922Z",
+  "tAgi": "2031-08-02T10:23:29.138Z",
   "progress": 42.372,
   "band": {
-    "earlyP10": "2028-10-08T21:51:24.518Z",
-    "lateP90": "2034-04-14T06:22:03.326Z",
-    "likelyEarly": "2030-02-24T05:59:04.220Z",
-    "likelyLate": "2032-11-26T22:14:23.624Z"
+    "earlyP10": "2028-10-17T06:30:22.115Z",
+    "lateP90": "2034-05-17T14:16:36.161Z",
+    "likelyEarly": "2030-03-10T20:26:55.627Z",
+    "likelyLate": "2032-12-24T00:20:02.649Z"
   },
   "anchor": "2032-01-01T00:00:00.000Z",
-  "deltaMonths": -5.664576,
+  "deltaMonths": -4.979717,
   "movers": [
     {
       "factorId": "training-compute-growth",
@@ -38,6 +38,12 @@
       "citation": "https://www.iea.org/reports/electricity-2025"
     },
     {
+      "factorId": "macro-headwinds",
+      "contributionMonths": 1.351281,
+      "rationale": "Macro & bubble risk is running high at 0.98 — a headwind pushing the date later.",
+      "citation": "https://fred.stlouisfed.org/series/RECPROUSM156N"
+    },
+    {
       "factorId": "autonomy-horizon",
       "contributionMonths": -1.2636,
       "rationale": "Autonomy horizon is moderate at 0.60 — a tailwind pulling the date sooner.",
@@ -57,8 +63,8 @@
     },
     {
       "factorId": "capital-formation",
-      "contributionMonths": -1.008504,
-      "rationale": "AI capital formation is moderate at 0.52 — a tailwind pulling the date sooner.",
+      "contributionMonths": -1.016232,
+      "rationale": "AI capital formation is moderate at 0.53 — a tailwind pulling the date sooner.",
       "citation": "https://hai.stanford.edu/ai-index/2025-ai-index-report"
     },
     {
@@ -86,12 +92,6 @@
       "citation": "https://www.pewresearch.org/topic/science/science-issues/artificial-intelligence/"
     },
     {
-      "factorId": "macro-headwinds",
-      "contributionMonths": 0.641695,
-      "rationale": "Macro & bubble risk is running low at 0.22 — a headwind pushing the date later.",
-      "citation": "https://fred.stlouisfed.org/series/RECPROUSM156N"
-    },
-    {
       "factorId": "data-availability",
       "contributionMonths": 0.591848,
       "rationale": "Training-data scarcity is moderate at 0.50 — a headwind pushing the date later.",
@@ -99,8 +99,8 @@
     },
     {
       "factorId": "research-velocity",
-      "contributionMonths": -0.552672,
-      "rationale": "Research velocity is moderate at 0.61 — a tailwind pulling the date sooner.",
+      "contributionMonths": -0.562671,
+      "rationale": "Research velocity is moderate at 0.62 — a tailwind pulling the date sooner.",
       "citation": "https://arxiv.org/list/cs.AI/recent"
     },
     {
@@ -123,7 +123,7 @@
     },
     {
       "factorId": "frontier-release-cadence",
-      "contributionMonths": -0.0238,
+      "contributionMonths": -0.0308,
       "rationale": "Frontier release cadence is running low at 0.02 — a tailwind pulling the date sooner.",
       "citation": "https://epoch.ai/data/notable-ai-models"
     }
