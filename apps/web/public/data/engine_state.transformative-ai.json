@@ -1,17 +1,17 @@
 {
-  "runId": "refresh-daily-20261208T181736443Z-transformative-ai",
-  "ts": "2026-12-08T18:17:36.443Z",
+  "runId": "refresh-hourly-20261208T231248184Z-transformative-ai",
+  "ts": "2026-12-08T23:12:48.184Z",
   "definition": "transformative-ai",
-  "tAgi": "2031-07-26T11:15:57.440Z",
+  "tAgi": "2031-07-19T17:32:59.011Z",
   "progress": 42.372,
   "band": {
-    "earlyP10": "2028-10-15T00:57:03.758Z",
-    "lateP90": "2034-05-05T21:34:51.122Z",
-    "likelyEarly": "2030-03-06T06:06:30.599Z",
-    "likelyLate": "2032-12-14T16:25:24.281Z"
+    "earlyP10": "2028-10-12T11:11:06.106Z",
+    "lateP90": "2034-04-24T23:54:51.916Z",
+    "likelyEarly": "2030-03-01T14:22:02.559Z",
+    "likelyLate": "2032-12-05T20:43:55.463Z"
   },
   "anchor": "2032-01-01T00:00:00.000Z",
-  "deltaMonths": -5.208504,
+  "deltaMonths": -5.429886,
   "movers": [
     {
       "factorId": "training-compute-growth",
@@ -38,9 +38,15 @@
       "citation": "https://www.iea.org/reports/electricity-2025"
     },
     {
+      "factorId": "capital-formation",
+      "contributionMonths": -1.42002,
+      "rationale": "AI capital formation is running high at 0.73 — a tailwind pulling the date sooner.",
+      "citation": "https://hai.stanford.edu/ai-index/2025-ai-index-report"
+    },
+    {
       "factorId": "macro-headwinds",
-      "contributionMonths": 1.362951,
-      "rationale": "Macro & bubble risk is running high at 1.00 — a headwind pushing the date later.",
+      "contributionMonths": 1.361583,
+      "rationale": "Macro & bubble risk is running high at 0.99 — a headwind pushing the date later.",
       "citation": "https://fred.stlouisfed.org/series/RECPROUSM156N"
     },
     {
@@ -48,12 +54,6 @@
       "contributionMonths": -1.2636,
       "rationale": "Autonomy horizon is moderate at 0.60 — a tailwind pulling the date sooner.",
       "citation": "https://metr.org/blog/2025-03-19-measuring-ai-ability-to-complete-long-tasks/"
-    },
-    {
-      "factorId": "capital-formation",
-      "contributionMonths": -1.234548,
-      "rationale": "AI capital formation is moderate at 0.64 — a tailwind pulling the date sooner.",
-      "citation": "https://hai.stanford.edu/ai-index/2025-ai-index-report"
     },
     {
       "factorId": "hardware-supply",
@@ -93,8 +93,8 @@
     },
     {
       "factorId": "research-velocity",
-      "contributionMonths": -0.607212,
-      "rationale": "Research velocity is running high at 0.67 — a tailwind pulling the date sooner.",
+      "contributionMonths": -0.641754,
+      "rationale": "Research velocity is running high at 0.71 — a tailwind pulling the date sooner.",
       "citation": "https://arxiv.org/list/cs.AI/recent"
     },
     {
