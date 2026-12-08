@@ -1,17 +1,17 @@
 {
-  "runId": "refresh-hourly-20261208T114101756Z-strong-agi",
-  "ts": "2026-12-08T11:41:01.756Z",
+  "runId": "refresh-daily-20261208T181736443Z-strong-agi",
+  "ts": "2026-12-08T18:17:36.443Z",
   "definition": "strong-agi",
-  "tAgi": "2039-05-30T01:41:06.724Z",
+  "tAgi": "2039-05-24T02:56:09.650Z",
   "progress": 30.96,
   "band": {
-    "earlyP10": "2031-12-04T17:15:21.470Z",
-    "lateP90": "2046-11-22T10:06:51.978Z",
-    "likelyEarly": "2035-09-01T09:28:14.097Z",
-    "likelyLate": "2043-02-24T17:53:59.351Z"
+    "earlyP10": "2031-12-02T12:06:56.741Z",
+    "lateP90": "2046-11-12T17:45:22.559Z",
+    "likelyEarly": "2035-08-28T07:31:33.196Z",
+    "likelyLate": "2043-02-16T22:20:46.104Z"
   },
   "anchor": "2040-01-01T00:00:00.000Z",
-  "deltaMonths": -7.094348,
+  "deltaMonths": -7.289765,
   "movers": [
     {
       "factorId": "training-compute-growth",
@@ -63,7 +63,7 @@
     },
     {
       "factorId": "macro-headwinds",
-      "contributionMonths": 0.974025,
+      "contributionMonths": 0.973536,
       "rationale": "Macro & bubble risk is running high at 1.00 — a headwind pushing the date later.",
       "citation": "https://fred.stlouisfed.org/series/RECPROUSM156N"
     },
@@ -74,6 +74,12 @@
       "citation": "https://www.bis.gov/"
     },
     {
+      "factorId": "capital-formation",
+      "contributionMonths": -0.88182,
+      "rationale": "AI capital formation is moderate at 0.64 — a tailwind pulling the date sooner.",
+      "citation": "https://hai.stanford.edu/ai-index/2025-ai-index-report"
+    },
+    {
       "factorId": "policy-friction",
       "contributionMonths": 0.864153,
       "rationale": "Policy friction is running low at 0.38 — a headwind pushing the date later.",
@@ -81,15 +87,9 @@
     },
     {
       "factorId": "research-velocity",
-      "contributionMonths": -0.762348,
-      "rationale": "Research velocity is moderate at 0.63 — a tailwind pulling the date sooner.",
+      "contributionMonths": -0.809616,
+      "rationale": "Research velocity is running high at 0.67 — a tailwind pulling the date sooner.",
       "citation": "https://arxiv.org/list/cs.AI/recent"
-    },
-    {
-      "factorId": "capital-formation",
-      "contributionMonths": -0.73416,
-      "rationale": "AI capital formation is moderate at 0.53 — a tailwind pulling the date sooner.",
-      "citation": "https://hai.stanford.edu/ai-index/2025-ai-index-report"
     },
     {
       "factorId": "public-backlash-pressure",

@@ -1,17 +1,17 @@
 {
-  "runId": "refresh-hourly-20261208T114101756Z-transformative-ai",
-  "ts": "2026-12-08T11:41:01.756Z",
+  "runId": "refresh-daily-20261208T181736443Z-transformative-ai",
+  "ts": "2026-12-08T18:17:36.443Z",
   "definition": "transformative-ai",
-  "tAgi": "2031-08-02T20:40:12.294Z",
+  "tAgi": "2031-07-26T11:15:57.440Z",
   "progress": 42.372,
   "band": {
-    "earlyP10": "2028-10-17T19:58:31.047Z",
-    "lateP90": "2034-05-17T21:21:53.541Z",
-    "likelyEarly": "2030-03-11T08:19:21.670Z",
-    "likelyLate": "2032-12-24T09:01:02.918Z"
+    "earlyP10": "2028-10-15T00:57:03.758Z",
+    "lateP90": "2034-05-05T21:34:51.122Z",
+    "likelyEarly": "2030-03-06T06:06:30.599Z",
+    "likelyLate": "2032-12-14T16:25:24.281Z"
   },
   "anchor": "2032-01-01T00:00:00.000Z",
-  "deltaMonths": -4.965646,
+  "deltaMonths": -5.208504,
   "movers": [
     {
       "factorId": "training-compute-growth",
@@ -39,7 +39,7 @@
     },
     {
       "factorId": "macro-headwinds",
-      "contributionMonths": 1.363634,
+      "contributionMonths": 1.362951,
       "rationale": "Macro & bubble risk is running high at 1.00 — a headwind pushing the date later.",
       "citation": "https://fred.stlouisfed.org/series/RECPROUSM156N"
     },
@@ -48,6 +48,12 @@
       "contributionMonths": -1.2636,
       "rationale": "Autonomy horizon is moderate at 0.60 — a tailwind pulling the date sooner.",
       "citation": "https://metr.org/blog/2025-03-19-measuring-ai-ability-to-complete-long-tasks/"
+    },
+    {
+      "factorId": "capital-formation",
+      "contributionMonths": -1.234548,
+      "rationale": "AI capital formation is moderate at 0.64 — a tailwind pulling the date sooner.",
+      "citation": "https://hai.stanford.edu/ai-index/2025-ai-index-report"
     },
     {
       "factorId": "hardware-supply",
@@ -60,12 +66,6 @@
       "contributionMonths": -1.04958,
       "rationale": "Labor automation exposure is moderate at 0.51 — a tailwind pulling the date sooner.",
       "citation": "https://www.anthropic.com/economic-index"
-    },
-    {
-      "factorId": "capital-formation",
-      "contributionMonths": -1.027824,
-      "rationale": "AI capital formation is moderate at 0.53 — a tailwind pulling the date sooner.",
-      "citation": "https://hai.stanford.edu/ai-index/2025-ai-index-report"
     },
     {
       "factorId": "algorithmic-efficiency",
@@ -92,16 +92,16 @@
       "citation": "https://www.pewresearch.org/topic/science/science-issues/artificial-intelligence/"
     },
     {
+      "factorId": "research-velocity",
+      "contributionMonths": -0.607212,
+      "rationale": "Research velocity is running high at 0.67 — a tailwind pulling the date sooner.",
+      "citation": "https://arxiv.org/list/cs.AI/recent"
+    },
+    {
       "factorId": "data-availability",
       "contributionMonths": 0.591848,
       "rationale": "Training-data scarcity is moderate at 0.50 — a headwind pushing the date later.",
       "citation": "https://epoch.ai/blog/will-we-run-out-of-data-limits-of-llm-scaling-based-on-human-generated-data"
-    },
-    {
-      "factorId": "research-velocity",
-      "contributionMonths": -0.571761,
-      "rationale": "Research velocity is moderate at 0.63 — a tailwind pulling the date sooner.",
-      "citation": "https://arxiv.org/list/cs.AI/recent"
     },
     {
       "factorId": "safety-eval-pressure",
