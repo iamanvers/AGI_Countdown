@@ -1,5 +1,5 @@
 {
-  "ts": "2026-12-10T00:45:16.980Z",
+  "ts": "2026-12-10T15:06:11.273Z",
   "smoothingAlpha": 0.5,
   "formula": "T_AGI = Anchor + Δfactors",
   "definitions": [
@@ -215,7 +215,7 @@
       "weight": 3,
       "normalization": "zscore",
       "reading": {
-        "normalized": 0.668,
+        "normalized": 0.666,
         "level": 0.554,
         "confidence": 0.673,
         "citation": "https://arxiv.org/list/cs.AI/recent",
@@ -223,15 +223,15 @@
           "applied": true,
           "method": "zscore",
           "sampleSize": 181,
-          "zScore": 0.698,
+          "zScore": 0.691,
           "percentile": 0.823,
           "volatility": 0.014
         }
       },
       "contributionMonths": {
-        "weak-agi": -0.877,
-        "transformative-ai": -0.607,
-        "strong-agi": -0.81
+        "weak-agi": -0.874,
+        "transformative-ai": -0.605,
+        "strong-agi": -0.807
       },
       "sources": [
         {
@@ -697,7 +697,7 @@
       "weight": 4,
       "normalization": "log-zscore",
       "reading": {
-        "normalized": 0.798,
+        "normalized": 0.799,
         "level": 0.541,
         "confidence": 0.69,
         "citation": "https://hai.stanford.edu/ai-index/2025-ai-index-report",
@@ -705,15 +705,15 @@
           "applied": true,
           "method": "log-zscore",
           "sampleSize": 181,
-          "zScore": 1.372,
+          "zScore": 1.383,
           "percentile": 0.823,
           "volatility": 0.029
         }
       },
       "contributionMonths": {
-        "weak-agi": -0.881,
-        "transformative-ai": -1.542,
-        "strong-agi": -1.101
+        "weak-agi": -0.882,
+        "transformative-ai": -1.544,
+        "strong-agi": -1.103
       },
       "sources": [
         {
@@ -738,7 +738,7 @@
       "weight": 3,
       "normalization": "zscore",
       "reading": {
-        "normalized": 0.987,
+        "normalized": 0.984,
         "level": 0.168,
         "confidence": 0.65,
         "citation": "https://fred.stlouisfed.org/series/RECPROUSM156N",
@@ -746,15 +746,15 @@
           "applied": true,
           "method": "zscore",
           "sampleSize": 181,
-          "zScore": 4.318,
-          "percentile": 0.967,
+          "zScore": 4.089,
+          "percentile": 0.961,
           "volatility": 0.001
         }
       },
       "contributionMonths": {
-        "weak-agi": 0.775,
-        "transformative-ai": 1.356,
-        "strong-agi": 0.969
+        "weak-agi": 0.774,
+        "transformative-ai": 1.354,
+        "strong-agi": 0.967
       },
       "sources": [
         {
@@ -815,7 +815,7 @@
       "weight": 4,
       "normalization": "momentum-01",
       "reading": {
-        "normalized": 0.017,
+        "normalized": 0.022,
         "level": 0.696,
         "confidence": 0.7,
         "citation": "https://epoch.ai/data/notable-ai-models",
@@ -823,15 +823,15 @@
           "applied": true,
           "method": "momentum-01",
           "sampleSize": 181,
-          "zScore": -1.682,
-          "percentile": 0.017,
+          "zScore": -1.679,
+          "percentile": 0.022,
           "volatility": 0.007
         }
       },
       "contributionMonths": {
-        "weak-agi": -0.024,
-        "transformative-ai": -0.024,
-        "strong-agi": -0.024
+        "weak-agi": -0.031,
+        "transformative-ai": -0.031,
+        "strong-agi": -0.031
       },
       "sources": [
         {
