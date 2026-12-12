@@ -1,17 +1,17 @@
 {
-  "runId": "refresh-daily-20261211T232347241Z-weak-agi",
-  "ts": "2026-12-11T23:23:47.241Z",
+  "runId": "refresh-hourly-20261212T011322658Z-weak-agi",
+  "ts": "2026-12-12T01:13:22.658Z",
   "definition": "weak-agi",
-  "tAgi": "2027-09-19T12:26:58.197Z",
+  "tAgi": "2027-09-19T12:19:52.562Z",
   "progress": 77.0875,
   "band": {
-    "earlyP10": "2026-12-11T23:23:47.241Z",
-    "lateP90": "2028-09-18T18:16:10.197Z",
-    "likelyEarly": "2027-03-20T21:32:22.197Z",
-    "likelyLate": "2028-03-20T03:21:34.197Z"
+    "earlyP10": "2026-12-12T01:13:22.658Z",
+    "lateP90": "2028-09-18T18:09:04.562Z",
+    "likelyEarly": "2027-03-20T21:25:16.562Z",
+    "likelyLate": "2028-03-20T03:14:28.562Z"
   },
-  "anchor": "2028-05-16T23:58:16.707Z",
-  "deltaMonths": -7.900945,
+  "anchor": "2028-05-16T21:36:27.233Z",
+  "deltaMonths": -7.897871,
   "movers": [
     {
       "factorId": "frontier-benchmark-saturation",
@@ -39,8 +39,8 @@
     },
     {
       "factorId": "capital-formation",
-      "contributionMonths": -0.985872,
-      "rationale": "AI capital formation is running high at 0.89 — a tailwind pulling the date sooner.",
+      "contributionMonths": -1.003536,
+      "rationale": "AI capital formation is running high at 0.91 — a tailwind pulling the date sooner.",
       "citation": "https://hai.stanford.edu/ai-index/2025-ai-index-report"
     },
     {
@@ -63,13 +63,13 @@
     },
     {
       "factorId": "research-velocity",
-      "contributionMonths": -0.812747,
-      "rationale": "Research velocity is moderate at 0.62 — a tailwind pulling the date sooner.",
+      "contributionMonths": -0.790426,
+      "rationale": "Research velocity is moderate at 0.60 — a tailwind pulling the date sooner.",
       "citation": "https://arxiv.org/list/cs.AI/recent"
     },
     {
       "factorId": "macro-headwinds",
-      "contributionMonths": 0.769002,
+      "contributionMonths": 0.767419,
       "rationale": "Macro & bubble risk is running high at 0.97 — a headwind pushing the date later.",
       "citation": "https://fred.stlouisfed.org/series/RECPROUSM156N"
     },
