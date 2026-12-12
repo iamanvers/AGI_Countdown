@@ -1,17 +1,17 @@
 {
-  "runId": "refresh-hourly-20261212T163656078Z-weak-agi",
-  "ts": "2026-12-12T16:36:56.078Z",
+  "runId": "refresh-daily-20261212T220539309Z-weak-agi",
+  "ts": "2026-12-12T22:05:39.309Z",
   "definition": "weak-agi",
-  "tAgi": "2027-09-19T12:26:01.212Z",
+  "tAgi": "2027-09-20T21:13:46.391Z",
   "progress": 77.0875,
   "band": {
-    "earlyP10": "2026-12-12T16:36:56.078Z",
-    "lateP90": "2028-09-18T18:15:13.212Z",
-    "likelyEarly": "2027-03-20T21:31:25.212Z",
-    "likelyLate": "2028-03-20T03:20:37.212Z"
+    "earlyP10": "2026-12-12T22:05:39.309Z",
+    "lateP90": "2028-09-20T03:02:58.391Z",
+    "likelyEarly": "2027-03-22T06:19:10.391Z",
+    "likelyLate": "2028-03-21T12:08:22.391Z"
   },
-  "anchor": "2028-05-16T21:06:15.823Z",
-  "deltaMonths": -7.897042,
+  "anchor": "2028-05-16T22:57:53.889Z",
+  "deltaMonths": -7.854693,
   "movers": [
     {
       "factorId": "frontier-benchmark-saturation",
@@ -39,7 +39,7 @@
     },
     {
       "factorId": "capital-formation",
-      "contributionMonths": -1.002432,
+      "contributionMonths": -1.007952,
       "rationale": "AI capital formation is running high at 0.91 — a tailwind pulling the date sooner.",
       "citation": "https://hai.stanford.edu/ai-index/2025-ai-index-report"
     },
@@ -62,16 +62,16 @@
       "citation": "https://www.iea.org/reports/electricity-2025"
     },
     {
-      "factorId": "research-velocity",
-      "contributionMonths": -0.789113,
-      "rationale": "Research velocity is moderate at 0.60 — a tailwind pulling the date sooner.",
-      "citation": "https://arxiv.org/list/cs.AI/recent"
-    },
-    {
       "factorId": "macro-headwinds",
-      "contributionMonths": 0.765831,
+      "contributionMonths": 0.764241,
       "rationale": "Macro & bubble risk is running high at 0.96 — a headwind pushing the date later.",
       "citation": "https://fred.stlouisfed.org/series/RECPROUSM156N"
+    },
+    {
+      "factorId": "research-velocity",
+      "contributionMonths": -0.732654,
+      "rationale": "Research velocity is moderate at 0.56 — a tailwind pulling the date sooner.",
+      "citation": "https://arxiv.org/list/cs.AI/recent"
     },
     {
       "factorId": "data-availability",
@@ -123,7 +123,7 @@
     },
     {
       "factorId": "frontier-release-cadence",
-      "contributionMonths": -0.0084,
+      "contributionMonths": -0.0154,
       "rationale": "Frontier release cadence is running low at 0.01 — a tailwind pulling the date sooner.",
       "citation": "https://epoch.ai/data/notable-ai-models"
     }
