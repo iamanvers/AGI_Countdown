@@ -1,17 +1,17 @@
 {
-  "runId": "refresh-daily-20261213T212825990Z-weak-agi",
-  "ts": "2026-12-13T21:28:25.990Z",
+  "runId": "refresh-hourly-20261213T223915294Z-weak-agi",
+  "ts": "2026-12-13T22:39:15.294Z",
   "definition": "weak-agi",
-  "tAgi": "2027-09-12T21:19:05.839Z",
+  "tAgi": "2027-09-08T08:52:41.942Z",
   "progress": 77.0875,
   "band": {
-    "earlyP10": "2026-12-13T21:28:25.990Z",
-    "lateP90": "2028-09-12T03:08:17.839Z",
-    "likelyEarly": "2027-03-14T06:24:29.839Z",
-    "likelyLate": "2028-03-13T12:13:41.839Z"
+    "earlyP10": "2026-12-13T22:39:15.294Z",
+    "lateP90": "2028-09-07T14:41:53.942Z",
+    "likelyEarly": "2027-03-09T17:58:05.942Z",
+    "likelyLate": "2028-03-08T23:47:17.942Z"
   },
-  "anchor": "2028-05-16T19:39:45.865Z",
-  "deltaMonths": -8.11289,
+  "anchor": "2028-05-16T21:08:06.700Z",
+  "deltaMonths": -8.263355,
   "movers": [
     {
       "factorId": "frontier-benchmark-saturation",
@@ -32,6 +32,12 @@
       "citation": "https://metr.org/blog/2025-03-19-measuring-ai-ability-to-complete-long-tasks/"
     },
     {
+      "factorId": "research-velocity",
+      "contributionMonths": -1.14816,
+      "rationale": "Research velocity is running high at 0.92 — a tailwind pulling the date sooner.",
+      "citation": "https://www.semanticscholar.org/"
+    },
+    {
       "factorId": "algorithmic-efficiency",
       "contributionMonths": -1.1396,
       "rationale": "Algorithmic efficiency is running high at 0.70 — a tailwind pulling the date sooner.",
@@ -39,15 +45,9 @@
     },
     {
       "factorId": "capital-formation",
-      "contributionMonths": -1.01016,
-      "rationale": "AI capital formation is running high at 0.92 — a tailwind pulling the date sooner.",
+      "contributionMonths": -1.007952,
+      "rationale": "AI capital formation is running high at 0.91 — a tailwind pulling the date sooner.",
       "citation": "https://hai.stanford.edu/ai-index/2025-ai-index-report"
-    },
-    {
-      "factorId": "research-velocity",
-      "contributionMonths": -0.974688,
-      "rationale": "Research velocity is running high at 0.78 — a tailwind pulling the date sooner.",
-      "citation": "https://www.semanticscholar.org/"
     },
     {
       "factorId": "datacenter-capex",
@@ -69,7 +69,7 @@
     },
     {
       "factorId": "macro-headwinds",
-      "contributionMonths": 0.76105,
+      "contributionMonths": 0.759449,
       "rationale": "Macro & bubble risk is running high at 0.95 — a headwind pushing the date later.",
       "citation": "https://fred.stlouisfed.org/series/RECPROUSM156N"
     },
@@ -123,8 +123,8 @@
     },
     {
       "factorId": "frontier-release-cadence",
-      "contributionMonths": -0.0308,
-      "rationale": "Frontier release cadence is running low at 0.02 — a tailwind pulling the date sooner.",
+      "contributionMonths": -0.0084,
+      "rationale": "Frontier release cadence is running low at 0.01 — a tailwind pulling the date sooner.",
       "citation": "https://epoch.ai/data/notable-ai-models"
     }
   ]

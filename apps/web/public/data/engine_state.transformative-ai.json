@@ -1,22 +1,22 @@
 {
-  "runId": "refresh-daily-20261213T212825990Z-transformative-ai",
-  "ts": "2026-12-13T21:28:25.990Z",
+  "runId": "refresh-hourly-20261213T223915294Z-transformative-ai",
+  "ts": "2026-12-13T22:39:15.294Z",
   "definition": "transformative-ai",
-  "tAgi": "2031-07-06T17:57:09.298Z",
+  "tAgi": "2031-07-03T19:21:49.053Z",
   "progress": 42.372,
   "band": {
-    "earlyP10": "2028-10-10T05:26:38.079Z",
-    "lateP90": "2034-04-01T06:27:40.517Z",
-    "likelyEarly": "2030-02-21T23:41:53.689Z",
-    "likelyLate": "2032-11-17T12:12:24.907Z"
+    "earlyP10": "2028-10-09T01:54:25.985Z",
+    "lateP90": "2034-03-27T12:49:12.121Z",
+    "likelyEarly": "2030-02-19T22:38:07.519Z",
+    "likelyLate": "2032-11-13T16:05:30.587Z"
   },
   "anchor": "2032-01-01T00:00:00.000Z",
-  "deltaMonths": -5.856448,
+  "deltaMonths": -5.953081,
   "movers": [
     {
       "factorId": "capital-formation",
-      "contributionMonths": -1.76778,
-      "rationale": "AI capital formation is running high at 0.92 — a tailwind pulling the date sooner.",
+      "contributionMonths": -1.763916,
+      "rationale": "AI capital formation is running high at 0.91 — a tailwind pulling the date sooner.",
       "citation": "https://hai.stanford.edu/ai-index/2025-ai-index-report"
     },
     {
@@ -45,7 +45,7 @@
     },
     {
       "factorId": "macro-headwinds",
-      "contributionMonths": 1.331837,
+      "contributionMonths": 1.329036,
       "rationale": "Macro & bubble risk is running high at 0.95 — a headwind pushing the date later.",
       "citation": "https://fred.stlouisfed.org/series/RECPROUSM156N"
     },
@@ -80,6 +80,12 @@
       "citation": "https://artificialintelligenceact.eu/"
     },
     {
+      "factorId": "research-velocity",
+      "contributionMonths": -0.79488,
+      "rationale": "Research velocity is running high at 0.92 — a tailwind pulling the date sooner.",
+      "citation": "https://www.semanticscholar.org/"
+    },
+    {
       "factorId": "export-control-friction",
       "contributionMonths": 0.742462,
       "rationale": "Export-control friction is moderate at 0.50 — a headwind pushing the date later.",
@@ -90,12 +96,6 @@
       "contributionMonths": 0.725029,
       "rationale": "Public backlash pressure is moderate at 0.46 — a headwind pushing the date later.",
       "citation": "https://www.pewresearch.org/topic/science/science-issues/artificial-intelligence/"
-    },
-    {
-      "factorId": "research-velocity",
-      "contributionMonths": -0.674784,
-      "rationale": "Research velocity is running high at 0.78 — a tailwind pulling the date sooner.",
-      "citation": "https://www.semanticscholar.org/"
     },
     {
       "factorId": "data-availability",
@@ -123,8 +123,8 @@
     },
     {
       "factorId": "frontier-release-cadence",
-      "contributionMonths": -0.0308,
-      "rationale": "Frontier release cadence is running low at 0.02 — a tailwind pulling the date sooner.",
+      "contributionMonths": -0.0084,
+      "rationale": "Frontier release cadence is running low at 0.01 — a tailwind pulling the date sooner.",
       "citation": "https://epoch.ai/data/notable-ai-models"
     }
   ]
