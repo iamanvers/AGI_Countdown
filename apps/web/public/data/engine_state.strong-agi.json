@@ -1,17 +1,17 @@
 {
-  "runId": "refresh-daily-20261212T220539309Z-strong-agi",
-  "ts": "2026-12-12T22:05:39.309Z",
+  "runId": "refresh-hourly-20261213T064607444Z-strong-agi",
+  "ts": "2026-12-13T06:46:07.444Z",
   "definition": "strong-agi",
-  "tAgi": "2039-05-15T21:40:46.189Z",
+  "tAgi": "2039-05-17T03:07:54.918Z",
   "progress": 30.96,
   "band": {
-    "earlyP10": "2031-12-01T17:04:53.095Z",
-    "lateP90": "2046-10-28T02:16:39.283Z",
-    "likelyEarly": "2035-08-23T19:22:49.642Z",
-    "likelyLate": "2043-02-04T23:58:42.736Z"
+    "earlyP10": "2031-12-02T10:04:08.713Z",
+    "lateP90": "2046-10-29T20:11:41.123Z",
+    "likelyEarly": "2035-08-24T18:36:01.816Z",
+    "likelyLate": "2043-02-06T11:39:48.020Z"
   },
   "anchor": "2040-01-01T00:00:00.000Z",
-  "deltaMonths": -7.5598,
+  "deltaMonths": -7.519481,
   "movers": [
     {
       "factorId": "training-compute-growth",
@@ -51,8 +51,8 @@
     },
     {
       "factorId": "capital-formation",
-      "contributionMonths": -1.25994,
-      "rationale": "AI capital formation is running high at 0.91 — a tailwind pulling the date sooner.",
+      "contributionMonths": -1.26546,
+      "rationale": "AI capital formation is running high at 0.92 — a tailwind pulling the date sooner.",
       "citation": "https://hai.stanford.edu/ai-index/2025-ai-index-report"
     },
     {
@@ -75,7 +75,7 @@
     },
     {
       "factorId": "macro-headwinds",
-      "contributionMonths": 0.955301,
+      "contributionMonths": 0.953309,
       "rationale": "Macro & bubble risk is running high at 0.96 — a headwind pushing the date later.",
       "citation": "https://fred.stlouisfed.org/series/RECPROUSM156N"
     },
@@ -86,14 +86,8 @@
       "citation": "https://artificialintelligenceact.eu/"
     },
     {
-      "factorId": "research-velocity",
-      "contributionMonths": -0.676296,
-      "rationale": "Research velocity is moderate at 0.56 — a tailwind pulling the date sooner.",
-      "citation": "https://arxiv.org/list/cs.AI/recent"
-    },
-    {
       "factorId": "public-backlash-pressure",
-      "contributionMonths": 0.653323,
+      "contributionMonths": 0.656226,
       "rationale": "Public backlash pressure is moderate at 0.45 — a headwind pushing the date later.",
       "citation": "https://www.pewresearch.org/topic/science/science-issues/artificial-intelligence/"
     },
@@ -102,6 +96,12 @@
       "contributionMonths": -0.648,
       "rationale": "Robotics & embodiment is moderate at 0.48 — a tailwind pulling the date sooner.",
       "citation": "https://ifr.org/worldrobotics/"
+    },
+    {
+      "factorId": "research-velocity",
+      "contributionMonths": -0.622968,
+      "rationale": "Research velocity is moderate at 0.51 — a tailwind pulling the date sooner.",
+      "citation": "https://arxiv.org/list/cs.AI/recent"
     },
     {
       "factorId": "safety-eval-pressure",
@@ -123,8 +123,8 @@
     },
     {
       "factorId": "frontier-release-cadence",
-      "contributionMonths": -0.0154,
-      "rationale": "Frontier release cadence is running low at 0.01 — a tailwind pulling the date sooner.",
+      "contributionMonths": -0.0238,
+      "rationale": "Frontier release cadence is running low at 0.02 — a tailwind pulling the date sooner.",
       "citation": "https://epoch.ai/data/notable-ai-models"
     }
   ]

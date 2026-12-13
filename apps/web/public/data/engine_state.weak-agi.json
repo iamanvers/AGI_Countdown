@@ -1,17 +1,17 @@
 {
-  "runId": "refresh-daily-20261212T220539309Z-weak-agi",
-  "ts": "2026-12-12T22:05:39.309Z",
+  "runId": "refresh-hourly-20261213T064607444Z-weak-agi",
+  "ts": "2026-12-13T06:46:07.444Z",
   "definition": "weak-agi",
-  "tAgi": "2027-09-20T21:13:46.391Z",
+  "tAgi": "2027-09-22T04:57:02.325Z",
   "progress": 77.0875,
   "band": {
-    "earlyP10": "2026-12-12T22:05:39.309Z",
-    "lateP90": "2028-09-20T03:02:58.391Z",
-    "likelyEarly": "2027-03-22T06:19:10.391Z",
-    "likelyLate": "2028-03-21T12:08:22.391Z"
+    "earlyP10": "2026-12-13T06:46:07.444Z",
+    "lateP90": "2028-09-21T10:46:14.325Z",
+    "likelyEarly": "2027-03-23T14:02:26.325Z",
+    "likelyLate": "2028-03-22T19:51:38.325Z"
   },
-  "anchor": "2028-05-16T22:57:53.889Z",
-  "deltaMonths": -7.854693,
+  "anchor": "2028-05-16T21:18:49.877Z",
+  "deltaMonths": -7.809008,
   "movers": [
     {
       "factorId": "frontier-benchmark-saturation",
@@ -39,8 +39,8 @@
     },
     {
       "factorId": "capital-formation",
-      "contributionMonths": -1.007952,
-      "rationale": "AI capital formation is running high at 0.91 — a tailwind pulling the date sooner.",
+      "contributionMonths": -1.012368,
+      "rationale": "AI capital formation is running high at 0.92 — a tailwind pulling the date sooner.",
       "citation": "https://hai.stanford.edu/ai-index/2025-ai-index-report"
     },
     {
@@ -63,21 +63,21 @@
     },
     {
       "factorId": "macro-headwinds",
-      "contributionMonths": 0.764241,
+      "contributionMonths": 0.762647,
       "rationale": "Macro & bubble risk is running high at 0.96 — a headwind pushing the date later.",
       "citation": "https://fred.stlouisfed.org/series/RECPROUSM156N"
-    },
-    {
-      "factorId": "research-velocity",
-      "contributionMonths": -0.732654,
-      "rationale": "Research velocity is moderate at 0.56 — a tailwind pulling the date sooner.",
-      "citation": "https://arxiv.org/list/cs.AI/recent"
     },
     {
       "factorId": "data-availability",
       "contributionMonths": 0.72337,
       "rationale": "Training-data scarcity is moderate at 0.50 — a headwind pushing the date later.",
       "citation": "https://epoch.ai/blog/will-we-run-out-of-data-limits-of-llm-scaling-based-on-human-generated-data"
+    },
+    {
+      "factorId": "research-velocity",
+      "contributionMonths": -0.674882,
+      "rationale": "Research velocity is moderate at 0.51 — a tailwind pulling the date sooner.",
+      "citation": "https://arxiv.org/list/cs.AI/recent"
     },
     {
       "factorId": "policy-friction",
@@ -99,7 +99,7 @@
     },
     {
       "factorId": "public-backlash-pressure",
-      "contributionMonths": 0.522658,
+      "contributionMonths": 0.524981,
       "rationale": "Public backlash pressure is moderate at 0.45 — a headwind pushing the date later.",
       "citation": "https://www.pewresearch.org/topic/science/science-issues/artificial-intelligence/"
     },
@@ -123,8 +123,8 @@
     },
     {
       "factorId": "frontier-release-cadence",
-      "contributionMonths": -0.0154,
-      "rationale": "Frontier release cadence is running low at 0.01 — a tailwind pulling the date sooner.",
+      "contributionMonths": -0.0238,
+      "rationale": "Frontier release cadence is running low at 0.02 — a tailwind pulling the date sooner.",
       "citation": "https://epoch.ai/data/notable-ai-models"
     }
   ]
