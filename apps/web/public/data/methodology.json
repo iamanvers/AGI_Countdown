@@ -1,5 +1,5 @@
 {
-  "ts": "2026-12-13T22:39:15.294Z",
+  "ts": "2026-12-14T10:30:46.082Z",
   "smoothingAlpha": 0.5,
   "formula": "T_AGI = Anchor + Δfactors",
   "definitions": [
@@ -215,7 +215,7 @@
       "weight": 3,
       "normalization": "zscore",
       "reading": {
-        "normalized": 0.92,
+        "normalized": 0.916,
         "level": 0.58,
         "confidence": 0.64,
         "citation": "https://www.semanticscholar.org/",
@@ -223,15 +223,15 @@
           "applied": true,
           "method": "zscore",
           "sampleSize": 181,
-          "zScore": 2.44,
-          "percentile": 0.95,
+          "zScore": 2.386,
+          "percentile": 0.945,
           "volatility": 0.014
         }
       },
       "contributionMonths": {
-        "weak-agi": -1.148,
-        "transformative-ai": -0.795,
-        "strong-agi": -1.06
+        "weak-agi": -1.143,
+        "transformative-ai": -0.791,
+        "strong-agi": -1.055
       },
       "sources": [
         {
@@ -435,7 +435,7 @@
       "weight": 3,
       "normalization": "zscore",
       "reading": {
-        "normalized": 0.457,
+        "normalized": 0.461,
         "level": 0.363,
         "confidence": 0.65,
         "citation": "https://www.pewresearch.org/topic/science/science-issues/artificial-intelligence/",
@@ -443,15 +443,15 @@
           "applied": true,
           "method": "zscore",
           "sampleSize": 181,
-          "zScore": -0.174,
-          "percentile": 0.967,
-          "volatility": 0.009
+          "zScore": -0.157,
+          "percentile": 0.972,
+          "volatility": 0.008
         }
       },
       "contributionMonths": {
-        "weak-agi": 0.527,
-        "transformative-ai": 0.725,
-        "strong-agi": 0.659
+        "weak-agi": 0.53,
+        "transformative-ai": 0.728,
+        "strong-agi": 0.662
       },
       "sources": [
         {
@@ -697,7 +697,7 @@
       "weight": 4,
       "normalization": "log-zscore",
       "reading": {
-        "normalized": 0.913,
+        "normalized": 0.911,
         "level": 0.572,
         "confidence": 0.69,
         "citation": "https://hai.stanford.edu/ai-index/2025-ai-index-report",
@@ -705,15 +705,15 @@
           "applied": true,
           "method": "log-zscore",
           "sampleSize": 181,
-          "zScore": 2.357,
-          "percentile": 0.989,
+          "zScore": 2.331,
+          "percentile": 0.983,
           "volatility": 0.03
         }
       },
       "contributionMonths": {
-        "weak-agi": -1.008,
-        "transformative-ai": -1.764,
-        "strong-agi": -1.26
+        "weak-agi": -1.006,
+        "transformative-ai": -1.76,
+        "strong-agi": -1.257
       },
       "sources": [
         {
@@ -738,7 +738,7 @@
       "weight": 3,
       "normalization": "zscore",
       "reading": {
-        "normalized": 0.948,
+        "normalized": 0.944,
         "level": 0.168,
         "confidence": 0.65,
         "citation": "https://fred.stlouisfed.org/series/RECPROUSM156N",
@@ -746,15 +746,15 @@
           "applied": true,
           "method": "zscore",
           "sampleSize": 181,
-          "zScore": 2.901,
-          "percentile": 0.912,
+          "zScore": 2.82,
+          "percentile": 0.906,
           "volatility": 0.001
         }
       },
       "contributionMonths": {
-        "weak-agi": 0.759,
-        "transformative-ai": 1.329,
-        "strong-agi": 0.949
+        "weak-agi": 0.758,
+        "transformative-ai": 1.326,
+        "strong-agi": 0.947
       },
       "sources": [
         {
@@ -823,7 +823,7 @@
           "applied": true,
           "method": "momentum-01",
           "sampleSize": 181,
-          "zScore": -1.66,
+          "zScore": -1.659,
           "percentile": 0.006,
           "volatility": 0.007
         }
