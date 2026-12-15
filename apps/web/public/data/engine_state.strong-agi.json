@@ -1,17 +1,17 @@
 {
-  "runId": "refresh-daily-20261215T013229056Z-strong-agi",
-  "ts": "2026-12-15T01:32:29.056Z",
+  "runId": "refresh-weekly-20261215T022901680Z-strong-agi",
+  "ts": "2026-12-15T02:29:01.680Z",
   "definition": "strong-agi",
-  "tAgi": "2039-05-13T06:05:58.357Z",
+  "tAgi": "2039-05-28T10:09:15.390Z",
   "progress": 30.96,
   "band": {
-    "earlyP10": "2031-12-01T22:30:59.910Z",
-    "lateP90": "2046-10-22T13:40:56.804Z",
-    "likelyEarly": "2035-08-22T14:18:29.134Z",
-    "likelyLate": "2043-01-31T21:53:27.580Z"
+    "earlyP10": "2031-12-08T00:42:49.823Z",
+    "lateP90": "2046-11-15T19:35:40.957Z",
+    "likelyEarly": "2035-09-02T05:26:02.607Z",
+    "likelyLate": "2043-02-20T14:52:28.173Z"
   },
   "anchor": "2040-01-01T00:00:00.000Z",
-  "deltaMonths": -7.646838,
+  "deltaMonths": -7.148464,
   "movers": [
     {
       "factorId": "training-compute-growth",
@@ -51,7 +51,7 @@
     },
     {
       "factorId": "capital-formation",
-      "contributionMonths": -1.25442,
+      "contributionMonths": -1.25166,
       "rationale": "AI capital formation is running high at 0.91 — a tailwind pulling the date sooner.",
       "citation": "https://hai.stanford.edu/ai-index/2025-ai-index-report"
     },
@@ -75,7 +75,7 @@
     },
     {
       "factorId": "macro-headwinds",
-      "contributionMonths": 0.945298,
+      "contributionMonths": 0.94278,
       "rationale": "Macro & bubble risk is running high at 0.94 — a headwind pushing the date later.",
       "citation": "https://fred.stlouisfed.org/series/RECPROUSM156N"
     },
@@ -84,12 +84,6 @@
       "contributionMonths": 0.864153,
       "rationale": "Policy friction is running low at 0.38 — a headwind pushing the date later.",
       "citation": "https://artificialintelligenceact.eu/"
-    },
-    {
-      "factorId": "research-velocity",
-      "contributionMonths": -0.778104,
-      "rationale": "Research velocity is moderate at 0.64 — a tailwind pulling the date sooner.",
-      "citation": "https://arxiv.org/list/cs.AI/recent"
     },
     {
       "factorId": "public-backlash-pressure",
@@ -114,6 +108,12 @@
       "contributionMonths": -0.52479,
       "rationale": "Labor automation exposure is moderate at 0.51 — a tailwind pulling the date sooner.",
       "citation": "https://www.anthropic.com/economic-index"
+    },
+    {
+      "factorId": "research-velocity",
+      "contributionMonths": -0.279972,
+      "rationale": "Research velocity is running low at 0.23 — a tailwind pulling the date sooner.",
+      "citation": "https://arxiv.org/list/cs.AI/recent"
     },
     {
       "factorId": "adoption-usage",
