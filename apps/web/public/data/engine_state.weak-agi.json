@@ -1,17 +1,17 @@
 {
-  "runId": "refresh-hourly-20261214T103046082Z-weak-agi",
-  "ts": "2026-12-14T10:30:46.082Z",
+  "runId": "refresh-daily-20261215T013229056Z-weak-agi",
+  "ts": "2026-12-15T01:32:29.056Z",
   "definition": "weak-agi",
-  "tAgi": "2027-09-08T16:07:12.511Z",
+  "tAgi": "2027-09-17T21:57:34.814Z",
   "progress": 77.0875,
   "band": {
-    "earlyP10": "2026-12-14T10:30:46.082Z",
-    "lateP90": "2028-09-07T21:56:24.511Z",
-    "likelyEarly": "2027-03-10T01:12:36.511Z",
-    "likelyLate": "2028-03-09T07:01:48.511Z"
+    "earlyP10": "2026-12-15T01:32:29.056Z",
+    "lateP90": "2028-09-17T03:46:46.814Z",
+    "likelyEarly": "2027-03-19T07:02:58.814Z",
+    "likelyLate": "2028-03-18T12:52:10.814Z"
   },
   "anchor": "2028-05-16T22:36:27.535Z",
-  "deltaMonths": -8.255457,
+  "deltaMonths": -7.951769,
   "movers": [
     {
       "factorId": "frontier-benchmark-saturation",
@@ -32,12 +32,6 @@
       "citation": "https://metr.org/blog/2025-03-19-measuring-ai-ability-to-complete-long-tasks/"
     },
     {
-      "factorId": "research-velocity",
-      "contributionMonths": -1.143168,
-      "rationale": "Research velocity is running high at 0.92 — a tailwind pulling the date sooner.",
-      "citation": "https://www.semanticscholar.org/"
-    },
-    {
       "factorId": "algorithmic-efficiency",
       "contributionMonths": -1.1396,
       "rationale": "Algorithmic efficiency is running high at 0.70 — a tailwind pulling the date sooner.",
@@ -45,7 +39,7 @@
     },
     {
       "factorId": "capital-formation",
-      "contributionMonths": -1.005744,
+      "contributionMonths": -1.003536,
       "rationale": "AI capital formation is running high at 0.91 — a tailwind pulling the date sooner.",
       "citation": "https://hai.stanford.edu/ai-index/2025-ai-index-report"
     },
@@ -68,8 +62,14 @@
       "citation": "https://www.iea.org/reports/electricity-2025"
     },
     {
+      "factorId": "research-velocity",
+      "contributionMonths": -0.842946,
+      "rationale": "Research velocity is moderate at 0.64 — a tailwind pulling the date sooner.",
+      "citation": "https://arxiv.org/list/cs.AI/recent"
+    },
+    {
       "factorId": "macro-headwinds",
-      "contributionMonths": 0.757845,
+      "contributionMonths": 0.756238,
       "rationale": "Macro & bubble risk is running high at 0.94 — a headwind pushing the date later.",
       "citation": "https://fred.stlouisfed.org/series/RECPROUSM156N"
     },
@@ -99,8 +99,8 @@
     },
     {
       "factorId": "public-backlash-pressure",
-      "contributionMonths": 0.529596,
-      "rationale": "Public backlash pressure is moderate at 0.46 — a headwind pushing the date later.",
+      "contributionMonths": 0.532461,
+      "rationale": "Public backlash pressure is moderate at 0.47 — a headwind pushing the date later.",
       "citation": "https://www.pewresearch.org/topic/science/science-issues/artificial-intelligence/"
     },
     {
