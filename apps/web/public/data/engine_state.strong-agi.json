@@ -1,17 +1,17 @@
 {
-  "runId": "refresh-weekly-20261215T022901680Z-strong-agi",
-  "ts": "2026-12-15T02:29:01.680Z",
+  "runId": "refresh-hourly-20261215T082016713Z-strong-agi",
+  "ts": "2026-12-15T08:20:16.713Z",
   "definition": "strong-agi",
-  "tAgi": "2039-05-28T10:09:15.390Z",
+  "tAgi": "2039-05-28T09:48:36.779Z",
   "progress": 30.96,
   "band": {
-    "earlyP10": "2031-12-08T00:42:49.823Z",
-    "lateP90": "2046-11-15T19:35:40.957Z",
-    "likelyEarly": "2035-09-02T05:26:02.607Z",
-    "likelyLate": "2043-02-20T14:52:28.173Z"
+    "earlyP10": "2031-12-08T04:05:19.792Z",
+    "lateP90": "2046-11-15T15:31:53.766Z",
+    "likelyEarly": "2035-09-02T06:56:58.285Z",
+    "likelyLate": "2043-02-20T12:40:15.273Z"
   },
   "anchor": "2040-01-01T00:00:00.000Z",
-  "deltaMonths": -7.148464,
+  "deltaMonths": -7.148935,
   "movers": [
     {
       "factorId": "training-compute-growth",
@@ -51,7 +51,7 @@
     },
     {
       "factorId": "capital-formation",
-      "contributionMonths": -1.25166,
+      "contributionMonths": -1.2489,
       "rationale": "AI capital formation is running high at 0.91 — a tailwind pulling the date sooner.",
       "citation": "https://hai.stanford.edu/ai-index/2025-ai-index-report"
     },
@@ -75,8 +75,8 @@
     },
     {
       "factorId": "macro-headwinds",
-      "contributionMonths": 0.94278,
-      "rationale": "Macro & bubble risk is running high at 0.94 — a headwind pushing the date later.",
+      "contributionMonths": 0.940761,
+      "rationale": "Macro & bubble risk is running high at 0.93 — a headwind pushing the date later.",
       "citation": "https://fred.stlouisfed.org/series/RECPROUSM156N"
     },
     {
@@ -111,7 +111,7 @@
     },
     {
       "factorId": "research-velocity",
-      "contributionMonths": -0.279972,
+      "contributionMonths": -0.281184,
       "rationale": "Research velocity is running low at 0.23 — a tailwind pulling the date sooner.",
       "citation": "https://arxiv.org/list/cs.AI/recent"
     },
