@@ -1,29 +1,29 @@
 {
-  "runId": "refresh-hourly-20261216T155001561Z-transformative-ai",
-  "ts": "2026-12-16T15:50:01.561Z",
+  "runId": "refresh-daily-20261216T171054441Z-transformative-ai",
+  "ts": "2026-12-16T17:10:54.441Z",
   "definition": "transformative-ai",
-  "tAgi": "2031-07-02T02:26:30.682Z",
+  "tAgi": "2031-07-10T14:07:38.537Z",
   "progress": 42.372,
   "band": {
-    "earlyP10": "2028-10-10T00:38:30.019Z",
-    "lateP90": "2034-03-23T04:14:31.345Z",
-    "likelyEarly": "2030-02-19T13:32:30.350Z",
-    "likelyLate": "2032-11-10T15:20:31.014Z"
+    "earlyP10": "2028-10-13T10:57:23.475Z",
+    "lateP90": "2034-04-05T17:17:53.599Z",
+    "likelyEarly": "2030-02-25T12:32:31.006Z",
+    "likelyLate": "2032-11-21T15:42:46.068Z"
   },
   "anchor": "2032-01-01T00:00:00.000Z",
-  "deltaMonths": -6.009101,
+  "deltaMonths": -5.730265,
   "movers": [
-    {
-      "factorId": "capital-formation",
-      "contributionMonths": -1.702092,
-      "rationale": "AI capital formation is running high at 0.88 — a tailwind pulling the date sooner.",
-      "citation": "https://hai.stanford.edu/ai-index/2025-ai-index-report"
-    },
     {
       "factorId": "training-compute-growth",
       "contributionMonths": -1.6524,
       "rationale": "Training compute growth is running high at 0.72 — a tailwind pulling the date sooner.",
       "citation": "https://epoch.ai/data/notable-ai-models"
+    },
+    {
+      "factorId": "capital-formation",
+      "contributionMonths": -1.647996,
+      "rationale": "AI capital formation is running high at 0.85 — a tailwind pulling the date sooner.",
+      "citation": "https://hai.stanford.edu/ai-index/2025-ai-index-report"
     },
     {
       "factorId": "datacenter-capex",
@@ -45,7 +45,7 @@
     },
     {
       "factorId": "macro-headwinds",
-      "contributionMonths": 1.30855,
+      "contributionMonths": 1.305699,
       "rationale": "Macro & bubble risk is running high at 0.92 — a headwind pushing the date later.",
       "citation": "https://fred.stlouisfed.org/series/RECPROUSM156N"
     },
@@ -74,12 +74,6 @@
       "citation": "https://aiindex.stanford.edu/report/"
     },
     {
-      "factorId": "research-velocity",
-      "contributionMonths": -0.876942,
-      "rationale": "Research velocity is running high at 0.95 — a tailwind pulling the date sooner.",
-      "citation": "https://arxiv.org/list/cs.AI/recent"
-    },
-    {
       "factorId": "policy-friction",
       "contributionMonths": 0.864153,
       "rationale": "Policy friction is running low at 0.38 — a headwind pushing the date later.",
@@ -96,6 +90,12 @@
       "contributionMonths": 0.732133,
       "rationale": "Public backlash pressure is moderate at 0.47 — a headwind pushing the date later.",
       "citation": "https://www.pewresearch.org/topic/science/science-issues/artificial-intelligence/"
+    },
+    {
+      "factorId": "research-velocity",
+      "contributionMonths": -0.671751,
+      "rationale": "Research velocity is running high at 0.74 — a tailwind pulling the date sooner.",
+      "citation": "https://arxiv.org/list/cs.AI/recent"
     },
     {
       "factorId": "data-availability",
@@ -123,8 +123,8 @@
     },
     {
       "factorId": "frontier-release-cadence",
-      "contributionMonths": -0.0308,
-      "rationale": "Frontier release cadence is running low at 0.02 — a tailwind pulling the date sooner.",
+      "contributionMonths": -0.0084,
+      "rationale": "Frontier release cadence is running low at 0.01 — a tailwind pulling the date sooner.",
       "citation": "https://epoch.ai/data/notable-ai-models"
     }
   ]
