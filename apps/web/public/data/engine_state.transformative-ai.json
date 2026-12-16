@@ -1,21 +1,21 @@
 {
-  "runId": "refresh-hourly-20261216T040911876Z-transformative-ai",
-  "ts": "2026-12-16T04:09:11.876Z",
+  "runId": "refresh-hourly-20261216T155001561Z-transformative-ai",
+  "ts": "2026-12-16T15:50:01.561Z",
   "definition": "transformative-ai",
-  "tAgi": "2031-07-02T05:30:48.764Z",
+  "tAgi": "2031-07-02T02:26:30.682Z",
   "progress": 42.372,
   "band": {
-    "earlyP10": "2028-10-09T18:51:42.135Z",
-    "lateP90": "2034-03-23T16:09:55.393Z",
-    "likelyEarly": "2030-02-19T12:11:15.449Z",
-    "likelyLate": "2032-11-10T22:50:22.079Z"
+    "earlyP10": "2028-10-10T00:38:30.019Z",
+    "lateP90": "2034-03-23T04:14:31.345Z",
+    "likelyEarly": "2030-02-19T13:32:30.350Z",
+    "likelyLate": "2032-11-10T15:20:31.014Z"
   },
   "anchor": "2032-01-01T00:00:00.000Z",
-  "deltaMonths": -6.004896,
+  "deltaMonths": -6.009101,
   "movers": [
     {
       "factorId": "capital-formation",
-      "contributionMonths": -1.704024,
+      "contributionMonths": -1.702092,
       "rationale": "AI capital formation is running high at 0.88 — a tailwind pulling the date sooner.",
       "citation": "https://hai.stanford.edu/ai-index/2025-ai-index-report"
     },
@@ -45,7 +45,7 @@
     },
     {
       "factorId": "macro-headwinds",
-      "contributionMonths": 1.311395,
+      "contributionMonths": 1.30855,
       "rationale": "Macro & bubble risk is running high at 0.92 — a headwind pushing the date later.",
       "citation": "https://fred.stlouisfed.org/series/RECPROUSM156N"
     },
@@ -75,7 +75,7 @@
     },
     {
       "factorId": "research-velocity",
-      "contributionMonths": -0.88065,
+      "contributionMonths": -0.876942,
       "rationale": "Research velocity is running high at 0.95 — a tailwind pulling the date sooner.",
       "citation": "https://arxiv.org/list/cs.AI/recent"
     },
@@ -123,7 +123,7 @@
     },
     {
       "factorId": "frontier-release-cadence",
-      "contributionMonths": -0.0238,
+      "contributionMonths": -0.0308,
       "rationale": "Frontier release cadence is running low at 0.02 — a tailwind pulling the date sooner.",
       "citation": "https://epoch.ai/data/notable-ai-models"
     }
