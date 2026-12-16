@@ -1,17 +1,17 @@
 {
-  "runId": "refresh-daily-20261216T171054441Z-transformative-ai",
-  "ts": "2026-12-16T17:10:54.441Z",
+  "runId": "refresh-hourly-20261216T225539781Z-transformative-ai",
+  "ts": "2026-12-16T22:55:39.781Z",
   "definition": "transformative-ai",
-  "tAgi": "2031-07-10T14:07:38.537Z",
+  "tAgi": "2031-07-23T22:40:30.528Z",
   "progress": 42.372,
   "band": {
-    "earlyP10": "2028-10-13T10:57:23.475Z",
-    "lateP90": "2034-04-05T17:17:53.599Z",
-    "likelyEarly": "2030-02-25T12:32:31.006Z",
-    "likelyLate": "2032-11-21T15:42:46.068Z"
+    "earlyP10": "2028-10-18T22:40:03.070Z",
+    "lateP90": "2034-04-26T22:40:57.986Z",
+    "likelyEarly": "2030-03-06T22:40:16.799Z",
+    "likelyLate": "2032-12-08T22:40:44.257Z"
   },
   "anchor": "2032-01-01T00:00:00.000Z",
-  "deltaMonths": -5.730265,
+  "deltaMonths": -5.29145,
   "movers": [
     {
       "factorId": "training-compute-growth",
@@ -21,8 +21,8 @@
     },
     {
       "factorId": "capital-formation",
-      "contributionMonths": -1.647996,
-      "rationale": "AI capital formation is running high at 0.85 — a tailwind pulling the date sooner.",
+      "contributionMonths": -1.588104,
+      "rationale": "AI capital formation is running high at 0.82 — a tailwind pulling the date sooner.",
       "citation": "https://hai.stanford.edu/ai-index/2025-ai-index-report"
     },
     {
@@ -45,8 +45,8 @@
     },
     {
       "factorId": "macro-headwinds",
-      "contributionMonths": 1.305699,
-      "rationale": "Macro & bubble risk is running high at 0.92 — a headwind pushing the date later.",
+      "contributionMonths": 1.302842,
+      "rationale": "Macro & bubble risk is running high at 0.91 — a headwind pushing the date later.",
       "citation": "https://fred.stlouisfed.org/series/RECPROUSM156N"
     },
     {
@@ -92,12 +92,6 @@
       "citation": "https://www.pewresearch.org/topic/science/science-issues/artificial-intelligence/"
     },
     {
-      "factorId": "research-velocity",
-      "contributionMonths": -0.671751,
-      "rationale": "Research velocity is running high at 0.74 — a tailwind pulling the date sooner.",
-      "citation": "https://arxiv.org/list/cs.AI/recent"
-    },
-    {
       "factorId": "data-availability",
       "contributionMonths": 0.591848,
       "rationale": "Training-data scarcity is moderate at 0.50 — a headwind pushing the date later.",
@@ -114,6 +108,12 @@
       "contributionMonths": -0.3888,
       "rationale": "Robotics & embodiment is moderate at 0.48 — a tailwind pulling the date sooner.",
       "citation": "https://ifr.org/worldrobotics/"
+    },
+    {
+      "factorId": "research-velocity",
+      "contributionMonths": -0.289971,
+      "rationale": "Research velocity is running low at 0.32 — a tailwind pulling the date sooner.",
+      "citation": "https://arxiv.org/list/cs.AI/recent"
     },
     {
       "factorId": "adoption-usage",
