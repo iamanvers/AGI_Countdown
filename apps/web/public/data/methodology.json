@@ -1,5 +1,5 @@
 {
-  "ts": "2026-12-16T22:55:39.781Z",
+  "ts": "2026-12-17T03:03:01.366Z",
   "smoothingAlpha": 0.5,
   "formula": "T_AGI = Anchor + Δfactors",
   "definitions": [
@@ -215,7 +215,7 @@
       "weight": 3,
       "normalization": "zscore",
       "reading": {
-        "normalized": 0.319,
+        "normalized": 0.318,
         "level": 0.535,
         "confidence": 0.673,
         "citation": "https://arxiv.org/list/cs.AI/recent",
@@ -223,15 +223,15 @@
           "applied": true,
           "method": "zscore",
           "sampleSize": 181,
-          "zScore": -0.76,
+          "zScore": -0.762,
           "percentile": 0.227,
           "volatility": 0.015
         }
       },
       "contributionMonths": {
-        "weak-agi": -0.419,
-        "transformative-ai": -0.29,
-        "strong-agi": -0.387
+        "weak-agi": -0.418,
+        "transformative-ai": -0.289,
+        "strong-agi": -0.385
       },
       "sources": [
         {
@@ -435,7 +435,7 @@
       "weight": 3,
       "normalization": "zscore",
       "reading": {
-        "normalized": 0.466,
+        "normalized": 0.471,
         "level": 0.363,
         "confidence": 0.65,
         "citation": "https://www.pewresearch.org/topic/science/science-issues/artificial-intelligence/",
@@ -443,15 +443,15 @@
           "applied": true,
           "method": "zscore",
           "sampleSize": 181,
-          "zScore": -0.138,
-          "percentile": 0.978,
+          "zScore": -0.117,
+          "percentile": 0.983,
           "volatility": 0.007
         }
       },
       "contributionMonths": {
-        "weak-agi": 0.532,
-        "transformative-ai": 0.732,
-        "strong-agi": 0.666
+        "weak-agi": 0.535,
+        "transformative-ai": 0.736,
+        "strong-agi": 0.669
       },
       "sources": [
         {
@@ -705,9 +705,9 @@
           "applied": true,
           "method": "log-zscore",
           "sampleSize": 181,
-          "zScore": 1.532,
-          "percentile": 0.912,
-          "volatility": 0.031
+          "zScore": 1.53,
+          "percentile": 0.906,
+          "volatility": 0.032
         }
       },
       "contributionMonths": {
@@ -738,7 +738,7 @@
       "weight": 3,
       "normalization": "zscore",
       "reading": {
-        "normalized": 0.911,
+        "normalized": 0.907,
         "level": 0.168,
         "confidence": 0.65,
         "citation": "https://fred.stlouisfed.org/series/RECPROUSM156N",
@@ -746,15 +746,15 @@
           "applied": true,
           "method": "zscore",
           "sampleSize": 181,
-          "zScore": 2.328,
-          "percentile": 0.862,
+          "zScore": 2.281,
+          "percentile": 0.856,
           "volatility": 0.001
         }
       },
       "contributionMonths": {
-        "weak-agi": 0.744,
-        "transformative-ai": 1.303,
-        "strong-agi": 0.931
+        "weak-agi": 0.743,
+        "transformative-ai": 1.3,
+        "strong-agi": 0.929
       },
       "sources": [
         {
@@ -823,7 +823,7 @@
           "applied": true,
           "method": "momentum-01",
           "sampleSize": 181,
-          "zScore": -1.653,
+          "zScore": -1.652,
           "percentile": 0.006,
           "volatility": 0.007
         }

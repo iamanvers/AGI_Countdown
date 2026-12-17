@@ -1,17 +1,17 @@
 {
-  "runId": "refresh-hourly-20261216T225539781Z-weak-agi",
-  "ts": "2026-12-16T22:55:39.781Z",
+  "runId": "refresh-hourly-20261217T030301366Z-weak-agi",
+  "ts": "2026-12-17T03:03:01.366Z",
   "definition": "weak-agi",
-  "tAgi": "2027-10-01T23:36:49.501Z",
+  "tAgi": "2027-10-01T15:35:13.791Z",
   "progress": 77.0875,
   "band": {
-    "earlyP10": "2026-12-16T22:55:39.781Z",
-    "lateP90": "2028-10-01T05:26:01.501Z",
-    "likelyEarly": "2027-04-02T08:42:13.501Z",
-    "likelyLate": "2028-04-01T14:31:25.501Z"
+    "earlyP10": "2026-12-17T03:03:01.366Z",
+    "lateP90": "2028-09-30T21:24:25.791Z",
+    "likelyEarly": "2027-04-02T00:40:37.791Z",
+    "likelyLate": "2028-04-01T06:29:49.791Z"
   },
-  "anchor": "2028-05-15T12:53:25.653Z",
-  "deltaMonths": -7.443379,
+  "anchor": "2028-05-15T03:01:07.204Z",
+  "deltaMonths": -7.440853,
   "movers": [
     {
       "factorId": "frontier-benchmark-saturation",
@@ -63,7 +63,7 @@
     },
     {
       "factorId": "macro-headwinds",
-      "contributionMonths": 0.744481,
+      "contributionMonths": 0.742845,
       "rationale": "Macro & bubble risk is running high at 0.91 — a headwind pushing the date later.",
       "citation": "https://fred.stlouisfed.org/series/RECPROUSM156N"
     },
@@ -93,7 +93,7 @@
     },
     {
       "factorId": "public-backlash-pressure",
-      "contributionMonths": 0.532461,
+      "contributionMonths": 0.53531,
       "rationale": "Public backlash pressure is moderate at 0.47 — a headwind pushing the date later.",
       "citation": "https://www.pewresearch.org/topic/science/science-issues/artificial-intelligence/"
     },
@@ -105,7 +105,7 @@
     },
     {
       "factorId": "research-velocity",
-      "contributionMonths": -0.418847,
+      "contributionMonths": -0.417534,
       "rationale": "Research velocity is running low at 0.32 — a tailwind pulling the date sooner.",
       "citation": "https://arxiv.org/list/cs.AI/recent"
     },
