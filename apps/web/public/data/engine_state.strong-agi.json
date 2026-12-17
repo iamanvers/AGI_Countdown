@@ -1,17 +1,17 @@
 {
-  "runId": "refresh-hourly-20261217T161833669Z-strong-agi",
-  "ts": "2026-12-17T16:18:33.669Z",
+  "runId": "refresh-hourly-20261217T205824970Z-strong-agi",
+  "ts": "2026-12-17T20:58:24.970Z",
   "definition": "strong-agi",
-  "tAgi": "2039-05-30T15:17:17.854Z",
+  "tAgi": "2039-05-30T08:31:52.704Z",
   "progress": 30.96,
   "band": {
-    "earlyP10": "2031-12-10T11:04:04.817Z",
-    "lateP90": "2046-11-17T19:30:30.891Z",
-    "likelyEarly": "2035-09-04T13:10:41.336Z",
-    "likelyLate": "2043-02-22T17:23:54.372Z"
+    "earlyP10": "2031-12-10T11:09:50.135Z",
+    "lateP90": "2046-11-17T05:53:55.273Z",
+    "likelyEarly": "2035-09-04T09:50:51.419Z",
+    "likelyLate": "2043-02-22T07:12:53.989Z"
   },
   "anchor": "2040-01-01T00:00:00.000Z",
-  "deltaMonths": -7.075726,
+  "deltaMonths": -7.084976,
   "movers": [
     {
       "factorId": "training-compute-growth",
@@ -75,8 +75,8 @@
     },
     {
       "factorId": "macro-headwinds",
-      "contributionMonths": 0.922908,
-      "rationale": "Macro & bubble risk is running high at 0.90 — a headwind pushing the date later.",
+      "contributionMonths": 0.920846,
+      "rationale": "Macro & bubble risk is running high at 0.89 — a headwind pushing the date later.",
       "citation": "https://fred.stlouisfed.org/series/RECPROUSM156N"
     },
     {
@@ -111,7 +111,7 @@
     },
     {
       "factorId": "research-velocity",
-      "contributionMonths": -0.364812,
+      "contributionMonths": -0.3636,
       "rationale": "Research velocity is running low at 0.30 — a tailwind pulling the date sooner.",
       "citation": "https://arxiv.org/list/cs.AI/recent"
     },
@@ -123,8 +123,8 @@
     },
     {
       "factorId": "frontier-release-cadence",
-      "contributionMonths": -0.0154,
-      "rationale": "Frontier release cadence is running low at 0.01 — a tailwind pulling the date sooner.",
+      "contributionMonths": -0.0238,
+      "rationale": "Frontier release cadence is running low at 0.02 — a tailwind pulling the date sooner.",
       "citation": "https://epoch.ai/data/notable-ai-models"
     }
   ]

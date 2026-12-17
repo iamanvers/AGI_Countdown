@@ -1,17 +1,17 @@
 {
-  "runId": "refresh-hourly-20261217T161833669Z-weak-agi",
-  "ts": "2026-12-17T16:18:33.669Z",
+  "runId": "refresh-hourly-20261217T205824970Z-weak-agi",
+  "ts": "2026-12-17T20:58:24.970Z",
   "definition": "weak-agi",
-  "tAgi": "2027-10-03T11:28:32.412Z",
+  "tAgi": "2027-10-03T05:01:20.702Z",
   "progress": 77.0875,
   "band": {
-    "earlyP10": "2026-12-17T16:18:33.669Z",
-    "lateP90": "2028-10-02T17:17:44.412Z",
-    "likelyEarly": "2027-04-03T20:33:56.412Z",
-    "likelyLate": "2028-04-03T02:23:08.412Z"
+    "earlyP10": "2026-12-17T20:58:24.970Z",
+    "lateP90": "2028-10-02T10:50:32.702Z",
+    "likelyEarly": "2027-04-03T14:06:44.702Z",
+    "likelyLate": "2028-04-02T19:55:56.702Z"
   },
-  "anchor": "2028-05-15T01:51:21.500Z",
-  "deltaMonths": -7.37918,
+  "anchor": "2028-05-15T01:47:05.881Z",
+  "deltaMonths": -7.387917,
   "movers": [
     {
       "factorId": "frontier-benchmark-saturation",
@@ -63,8 +63,8 @@
     },
     {
       "factorId": "macro-headwinds",
-      "contributionMonths": 0.738327,
-      "rationale": "Macro & bubble risk is running high at 0.90 — a headwind pushing the date later.",
+      "contributionMonths": 0.736677,
+      "rationale": "Macro & bubble risk is running high at 0.89 — a headwind pushing the date later.",
       "citation": "https://fred.stlouisfed.org/series/RECPROUSM156N"
     },
     {
@@ -105,7 +105,7 @@
     },
     {
       "factorId": "research-velocity",
-      "contributionMonths": -0.395213,
+      "contributionMonths": -0.3939,
       "rationale": "Research velocity is running low at 0.30 — a tailwind pulling the date sooner.",
       "citation": "https://arxiv.org/list/cs.AI/recent"
     },
@@ -123,8 +123,8 @@
     },
     {
       "factorId": "frontier-release-cadence",
-      "contributionMonths": -0.0154,
-      "rationale": "Frontier release cadence is running low at 0.01 — a tailwind pulling the date sooner.",
+      "contributionMonths": -0.0238,
+      "rationale": "Frontier release cadence is running low at 0.02 — a tailwind pulling the date sooner.",
       "citation": "https://epoch.ai/data/notable-ai-models"
     }
   ]
