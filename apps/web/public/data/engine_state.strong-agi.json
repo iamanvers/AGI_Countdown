@@ -1,17 +1,17 @@
 {
-  "runId": "refresh-hourly-20261217T093436098Z-strong-agi",
-  "ts": "2026-12-17T09:34:36.098Z",
+  "runId": "refresh-daily-20261217T125757406Z-strong-agi",
+  "ts": "2026-12-17T12:57:57.406Z",
   "definition": "strong-agi",
-  "tAgi": "2039-05-28T12:37:58.118Z",
+  "tAgi": "2039-05-29T16:38:40.988Z",
   "progress": 30.96,
   "band": {
-    "earlyP10": "2031-12-09T10:45:46.648Z",
-    "lateP90": "2046-11-14T14:30:09.588Z",
-    "likelyEarly": "2035-09-02T23:41:52.383Z",
-    "likelyLate": "2043-02-20T01:34:03.853Z"
+    "earlyP10": "2031-12-10T00:00:10.580Z",
+    "lateP90": "2046-11-16T09:17:11.396Z",
+    "likelyEarly": "2035-09-03T20:19:25.784Z",
+    "likelyLate": "2043-02-21T12:57:56.192Z"
   },
   "anchor": "2040-01-01T00:00:00.000Z",
-  "deltaMonths": -7.145071,
+  "deltaMonths": -7.106724,
   "movers": [
     {
       "factorId": "training-compute-growth",
@@ -50,16 +50,16 @@
       "citation": "https://investor.tsmc.com/english"
     },
     {
-      "factorId": "capital-formation",
-      "contributionMonths": -1.13436,
-      "rationale": "AI capital formation is running high at 0.82 — a tailwind pulling the date sooner.",
-      "citation": "https://hai.stanford.edu/ai-index/2025-ai-index-report"
-    },
-    {
       "factorId": "datacenter-capex",
       "contributionMonths": -1.125153,
       "rationale": "Datacenter capex is running high at 0.74 — a tailwind pulling the date sooner.",
       "citation": "https://investor.nvidia.com/financial-info/financial-reports/"
+    },
+    {
+      "factorId": "capital-formation",
+      "contributionMonths": -1.10538,
+      "rationale": "AI capital formation is running high at 0.80 — a tailwind pulling the date sooner.",
+      "citation": "https://hai.stanford.edu/ai-index/2025-ai-index-report"
     },
     {
       "factorId": "data-availability",
@@ -75,7 +75,7 @@
     },
     {
       "factorId": "macro-headwinds",
-      "contributionMonths": 0.926507,
+      "contributionMonths": 0.924966,
       "rationale": "Macro & bubble risk is running high at 0.90 — a headwind pushing the date later.",
       "citation": "https://fred.stlouisfed.org/series/RECPROUSM156N"
     },
@@ -111,8 +111,8 @@
     },
     {
       "factorId": "research-velocity",
-      "contributionMonths": -0.385416,
-      "rationale": "Research velocity is running low at 0.32 — a tailwind pulling the date sooner.",
+      "contributionMonths": -0.374508,
+      "rationale": "Research velocity is running low at 0.31 — a tailwind pulling the date sooner.",
       "citation": "https://arxiv.org/list/cs.AI/recent"
     },
     {

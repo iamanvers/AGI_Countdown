@@ -1,17 +1,17 @@
 {
-  "runId": "refresh-hourly-20261217T093436098Z-weak-agi",
-  "ts": "2026-12-17T09:34:36.098Z",
+  "runId": "refresh-daily-20261217T125757406Z-weak-agi",
+  "ts": "2026-12-17T12:57:57.406Z",
   "definition": "weak-agi",
-  "tAgi": "2027-10-01T16:06:56.143Z",
+  "tAgi": "2027-10-02T16:26:50.692Z",
   "progress": 77.0875,
   "band": {
-    "earlyP10": "2026-12-17T09:34:36.098Z",
-    "lateP90": "2028-09-30T21:56:08.143Z",
-    "likelyEarly": "2027-04-02T01:12:20.143Z",
-    "likelyLate": "2028-04-01T07:01:32.143Z"
+    "earlyP10": "2026-12-17T12:57:57.406Z",
+    "lateP90": "2028-10-01T22:16:02.692Z",
+    "likelyEarly": "2027-04-03T01:32:14.692Z",
+    "likelyLate": "2028-04-02T07:21:26.692Z"
   },
-  "anchor": "2028-05-15T02:15:46.463Z",
-  "deltaMonths": -7.439095,
+  "anchor": "2028-05-15T01:55:37.119Z",
+  "deltaMonths": -7.405326,
   "movers": [
     {
       "factorId": "frontier-benchmark-saturation",
@@ -38,16 +38,16 @@
       "citation": "https://aiindex.stanford.edu/report/"
     },
     {
-      "factorId": "capital-formation",
-      "contributionMonths": -0.907488,
-      "rationale": "AI capital formation is running high at 0.82 — a tailwind pulling the date sooner.",
-      "citation": "https://hai.stanford.edu/ai-index/2025-ai-index-report"
-    },
-    {
       "factorId": "datacenter-capex",
       "contributionMonths": -0.900123,
       "rationale": "Datacenter capex is running high at 0.74 — a tailwind pulling the date sooner.",
       "citation": "https://investor.nvidia.com/financial-info/financial-reports/"
+    },
+    {
+      "factorId": "capital-formation",
+      "contributionMonths": -0.884304,
+      "rationale": "AI capital formation is running high at 0.80 — a tailwind pulling the date sooner.",
+      "citation": "https://hai.stanford.edu/ai-index/2025-ai-index-report"
     },
     {
       "factorId": "hardware-supply",
@@ -63,7 +63,7 @@
     },
     {
       "factorId": "macro-headwinds",
-      "contributionMonths": 0.741205,
+      "contributionMonths": 0.739973,
       "rationale": "Macro & bubble risk is running high at 0.90 — a headwind pushing the date later.",
       "citation": "https://fred.stlouisfed.org/series/RECPROUSM156N"
     },
@@ -105,8 +105,8 @@
     },
     {
       "factorId": "research-velocity",
-      "contributionMonths": -0.417534,
-      "rationale": "Research velocity is running low at 0.32 — a tailwind pulling the date sooner.",
+      "contributionMonths": -0.405717,
+      "rationale": "Research velocity is running low at 0.31 — a tailwind pulling the date sooner.",
       "citation": "https://arxiv.org/list/cs.AI/recent"
     },
     {
