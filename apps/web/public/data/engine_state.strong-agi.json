@@ -1,17 +1,17 @@
 {
-  "runId": "refresh-hourly-20261218T184002471Z-strong-agi",
-  "ts": "2026-12-18T18:40:02.471Z",
+  "runId": "refresh-hourly-20261218T223903033Z-strong-agi",
+  "ts": "2026-12-18T22:39:03.033Z",
   "definition": "strong-agi",
-  "tAgi": "2039-05-29T04:59:26.020Z",
+  "tAgi": "2039-05-29T04:20:59.733Z",
   "progress": 30.96,
   "band": {
-    "earlyP10": "2031-12-10T13:09:46.160Z",
-    "lateP90": "2046-11-14T20:49:05.880Z",
-    "likelyEarly": "2035-09-03T21:04:36.090Z",
-    "likelyLate": "2043-02-20T12:54:15.950Z"
+    "earlyP10": "2031-12-10T15:17:48.096Z",
+    "lateP90": "2046-11-14T17:24:11.370Z",
+    "likelyEarly": "2035-09-03T21:49:23.915Z",
+    "likelyLate": "2043-02-20T10:52:35.551Z"
   },
   "anchor": "2040-01-01T00:00:00.000Z",
-  "deltaMonths": -7.122678,
+  "deltaMonths": -7.123555,
   "movers": [
     {
       "factorId": "training-compute-growth",
@@ -75,7 +75,7 @@
     },
     {
       "factorId": "macro-headwinds",
-      "contributionMonths": 0.911508,
+      "contributionMonths": 0.909419,
       "rationale": "Macro & bubble risk is running high at 0.87 — a headwind pushing the date later.",
       "citation": "https://fred.stlouisfed.org/series/RECPROUSM156N"
     },
@@ -111,7 +111,7 @@
     },
     {
       "factorId": "research-velocity",
-      "contributionMonths": -0.396324,
+      "contributionMonths": -0.395112,
       "rationale": "Research velocity is running low at 0.33 — a tailwind pulling the date sooner.",
       "citation": "https://arxiv.org/list/cs.AI/recent"
     },

@@ -1,5 +1,5 @@
 {
-  "ts": "2026-12-18T18:40:02.471Z",
+  "ts": "2026-12-18T22:39:03.033Z",
   "smoothingAlpha": 0.5,
   "formula": "T_AGI = Anchor + Δfactors",
   "definitions": [
@@ -215,7 +215,7 @@
       "weight": 3,
       "normalization": "zscore",
       "reading": {
-        "normalized": 0.327,
+        "normalized": 0.326,
         "level": 0.536,
         "confidence": 0.673,
         "citation": "https://arxiv.org/list/cs.AI/recent",
@@ -223,15 +223,15 @@
           "applied": true,
           "method": "zscore",
           "sampleSize": 181,
-          "zScore": -0.722,
+          "zScore": -0.726,
           "percentile": 0.271,
           "volatility": 0.015
         }
       },
       "contributionMonths": {
-        "weak-agi": -0.429,
-        "transformative-ai": -0.297,
-        "strong-agi": -0.396
+        "weak-agi": -0.428,
+        "transformative-ai": -0.296,
+        "strong-agi": -0.395
       },
       "sources": [
         {
@@ -705,8 +705,8 @@
           "applied": true,
           "method": "log-zscore",
           "sampleSize": 181,
-          "zScore": 1.305,
-          "percentile": 0.873,
+          "zScore": 1.307,
+          "percentile": 0.878,
           "volatility": 0.031
         }
       },
@@ -738,7 +738,7 @@
       "weight": 3,
       "normalization": "zscore",
       "reading": {
-        "normalized": 0.874,
+        "normalized": 0.87,
         "level": 0.168,
         "confidence": 0.65,
         "citation": "https://fred.stlouisfed.org/series/RECPROUSM156N",
@@ -746,15 +746,15 @@
           "applied": true,
           "method": "zscore",
           "sampleSize": 181,
-          "zScore": 1.933,
-          "percentile": 0.807,
+          "zScore": 1.899,
+          "percentile": 0.801,
           "volatility": 0.002
         }
       },
       "contributionMonths": {
-        "weak-agi": 0.729,
-        "transformative-ai": 1.276,
-        "strong-agi": 0.912
+        "weak-agi": 0.728,
+        "transformative-ai": 1.273,
+        "strong-agi": 0.909
       },
       "sources": [
         {
@@ -823,7 +823,7 @@
           "applied": true,
           "method": "momentum-01",
           "sampleSize": 181,
-          "zScore": -1.65,
+          "zScore": -1.651,
           "percentile": 0.006,
           "volatility": 0.007
         }
