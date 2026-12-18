@@ -1,17 +1,17 @@
 {
-  "runId": "refresh-hourly-20261217T205824970Z-transformative-ai",
-  "ts": "2026-12-17T20:58:24.970Z",
+  "runId": "refresh-hourly-20261218T001526064Z-transformative-ai",
+  "ts": "2026-12-18T00:15:26.064Z",
   "definition": "transformative-ai",
-  "tAgi": "2031-07-26T09:01:37.269Z",
+  "tAgi": "2031-07-26T01:47:58.562Z",
   "progress": 42.372,
   "band": {
-    "earlyP10": "2028-10-20T11:14:49.308Z",
-    "lateP90": "2034-04-30T06:48:25.230Z",
-    "likelyEarly": "2030-03-08T22:08:13.289Z",
-    "likelyLate": "2032-12-11T19:55:01.249Z"
+    "earlyP10": "2028-10-20T10:19:33.548Z",
+    "lateP90": "2034-04-29T17:16:23.576Z",
+    "likelyEarly": "2030-03-08T18:03:46.055Z",
+    "likelyLate": "2032-12-11T09:32:11.069Z"
   },
   "anchor": "2032-01-01T00:00:00.000Z",
-  "deltaMonths": -5.211569,
+  "deltaMonths": -5.221463,
   "movers": [
     {
       "factorId": "training-compute-growth",
@@ -45,7 +45,7 @@
     },
     {
       "factorId": "macro-headwinds",
-      "contributionMonths": 1.289185,
+      "contributionMonths": 1.286291,
       "rationale": "Macro & bubble risk is running high at 0.89 — a headwind pushing the date later.",
       "citation": "https://fred.stlouisfed.org/series/RECPROUSM156N"
     },
@@ -123,7 +123,7 @@
     },
     {
       "factorId": "frontier-release-cadence",
-      "contributionMonths": -0.0238,
+      "contributionMonths": -0.0308,
       "rationale": "Frontier release cadence is running low at 0.02 — a tailwind pulling the date sooner.",
       "citation": "https://epoch.ai/data/notable-ai-models"
     }
