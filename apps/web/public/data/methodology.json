@@ -1,5 +1,5 @@
 {
-  "ts": "2026-12-18T22:39:03.033Z",
+  "ts": "2026-12-19T01:55:21.039Z",
   "smoothingAlpha": 0.5,
   "formula": "T_AGI = Anchor + Δfactors",
   "definitions": [
@@ -215,7 +215,7 @@
       "weight": 3,
       "normalization": "zscore",
       "reading": {
-        "normalized": 0.326,
+        "normalized": 0.325,
         "level": 0.536,
         "confidence": 0.673,
         "citation": "https://arxiv.org/list/cs.AI/recent",
@@ -223,15 +223,15 @@
           "applied": true,
           "method": "zscore",
           "sampleSize": 181,
-          "zScore": -0.726,
+          "zScore": -0.731,
           "percentile": 0.271,
           "volatility": 0.015
         }
       },
       "contributionMonths": {
-        "weak-agi": -0.428,
-        "transformative-ai": -0.296,
-        "strong-agi": -0.395
+        "weak-agi": -0.427,
+        "transformative-ai": -0.295,
+        "strong-agi": -0.394
       },
       "sources": [
         {
@@ -705,8 +705,8 @@
           "applied": true,
           "method": "log-zscore",
           "sampleSize": 181,
-          "zScore": 1.307,
-          "percentile": 0.878,
+          "zScore": 1.309,
+          "percentile": 0.884,
           "volatility": 0.031
         }
       },
@@ -738,7 +738,7 @@
       "weight": 3,
       "normalization": "zscore",
       "reading": {
-        "normalized": 0.87,
+        "normalized": 0.866,
         "level": 0.168,
         "confidence": 0.65,
         "citation": "https://fred.stlouisfed.org/series/RECPROUSM156N",
@@ -746,15 +746,15 @@
           "applied": true,
           "method": "zscore",
           "sampleSize": 181,
-          "zScore": 1.899,
-          "percentile": 0.801,
+          "zScore": 1.867,
+          "percentile": 0.796,
           "volatility": 0.002
         }
       },
       "contributionMonths": {
-        "weak-agi": 0.728,
-        "transformative-ai": 1.273,
-        "strong-agi": 0.909
+        "weak-agi": 0.726,
+        "transformative-ai": 1.27,
+        "strong-agi": 0.907
       },
       "sources": [
         {
@@ -816,14 +816,14 @@
       "normalization": "momentum-01",
       "reading": {
         "normalized": 0.006,
-        "level": 0.693,
+        "level": 0.692,
         "confidence": 0.7,
         "citation": "https://epoch.ai/data/notable-ai-models",
         "rolling": {
           "applied": true,
           "method": "momentum-01",
           "sampleSize": 181,
-          "zScore": -1.651,
+          "zScore": -1.652,
           "percentile": 0.006,
           "volatility": 0.007
         }
