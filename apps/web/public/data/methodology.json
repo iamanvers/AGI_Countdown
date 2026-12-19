@@ -1,5 +1,5 @@
 {
-  "ts": "2026-12-19T18:08:12.898Z",
+  "ts": "2026-12-19T21:54:43.225Z",
   "smoothingAlpha": 0.5,
   "formula": "T_AGI = Anchor + Δfactors",
   "definitions": [
@@ -215,7 +215,7 @@
       "weight": 3,
       "normalization": "zscore",
       "reading": {
-        "normalized": 0.246,
+        "normalized": 0.247,
         "level": 0.53,
         "confidence": 0.673,
         "citation": "https://arxiv.org/list/cs.AI/recent",
@@ -223,15 +223,15 @@
           "applied": true,
           "method": "zscore",
           "sampleSize": 181,
-          "zScore": -1.12,
-          "percentile": 0.066,
+          "zScore": -1.114,
+          "percentile": 0.072,
           "volatility": 0.015
         }
       },
       "contributionMonths": {
-        "weak-agi": -0.323,
-        "transformative-ai": -0.224,
-        "strong-agi": -0.298
+        "weak-agi": -0.324,
+        "transformative-ai": -0.225,
+        "strong-agi": -0.299
       },
       "sources": [
         {
@@ -269,7 +269,7 @@
           "applied": true,
           "method": "momentum-01",
           "sampleSize": 181,
-          "zScore": -2.466,
+          "zScore": -2.716,
           "percentile": 0.022,
           "volatility": 0
         }
@@ -705,7 +705,7 @@
           "applied": true,
           "method": "log-zscore",
           "sampleSize": 181,
-          "zScore": 1.297,
+          "zScore": 1.294,
           "percentile": 0.884,
           "volatility": 0.031
         }
@@ -738,7 +738,7 @@
       "weight": 3,
       "normalization": "zscore",
       "reading": {
-        "normalized": 0.852,
+        "normalized": 0.848,
         "level": 0.168,
         "confidence": 0.65,
         "citation": "https://fred.stlouisfed.org/series/RECPROUSM156N",
@@ -746,15 +746,15 @@
           "applied": true,
           "method": "zscore",
           "sampleSize": 181,
-          "zScore": 1.75,
-          "percentile": 0.773,
+          "zScore": 1.723,
+          "percentile": 0.768,
           "volatility": 0.002
         }
       },
       "contributionMonths": {
-        "weak-agi": 0.72,
-        "transformative-ai": 1.26,
-        "strong-agi": 0.9
+        "weak-agi": 0.718,
+        "transformative-ai": 1.257,
+        "strong-agi": 0.898
       },
       "sources": [
         {
