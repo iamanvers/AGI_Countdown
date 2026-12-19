@@ -1,17 +1,17 @@
 {
-  "runId": "refresh-hourly-20261219T073125506Z-transformative-ai",
-  "ts": "2026-12-19T07:31:25.506Z",
+  "runId": "refresh-daily-20261219T115925760Z-transformative-ai",
+  "ts": "2026-12-19T11:59:25.760Z",
   "definition": "transformative-ai",
-  "tAgi": "2031-07-24T19:50:14.270Z",
+  "tAgi": "2031-07-25T15:26:26.134Z",
   "progress": 42.372,
   "band": {
-    "earlyP10": "2028-10-20T17:05:50.158Z",
-    "lateP90": "2034-04-26T22:34:38.382Z",
-    "likelyEarly": "2030-03-08T06:28:02.214Z",
-    "likelyLate": "2032-12-09T09:12:26.326Z"
+    "earlyP10": "2028-10-21T03:37:16.906Z",
+    "lateP90": "2034-04-28T03:15:35.362Z",
+    "likelyEarly": "2030-03-08T21:31:51.520Z",
+    "likelyLate": "2032-12-10T09:21:00.748Z"
   },
   "anchor": "2032-01-01T00:00:00.000Z",
-  "deltaMonths": -5.26248,
+  "deltaMonths": -5.235644,
   "movers": [
     {
       "factorId": "training-compute-growth",
@@ -45,7 +45,7 @@
     },
     {
       "factorId": "macro-headwinds",
-      "contributionMonths": 1.268055,
+      "contributionMonths": 1.265113,
       "rationale": "Macro & bubble risk is running high at 0.86 — a headwind pushing the date later.",
       "citation": "https://fred.stlouisfed.org/series/RECPROUSM156N"
     },
@@ -111,8 +111,8 @@
     },
     {
       "factorId": "research-velocity",
-      "contributionMonths": -0.295425,
-      "rationale": "Research velocity is running low at 0.33 — a tailwind pulling the date sooner.",
+      "contributionMonths": -0.257247,
+      "rationale": "Research velocity is running low at 0.28 — a tailwind pulling the date sooner.",
       "citation": "https://arxiv.org/list/cs.AI/recent"
     },
     {
@@ -123,8 +123,8 @@
     },
     {
       "factorId": "frontier-release-cadence",
-      "contributionMonths": -0.0154,
-      "rationale": "Frontier release cadence is running low at 0.01 — a tailwind pulling the date sooner.",
+      "contributionMonths": -0.0238,
+      "rationale": "Frontier release cadence is running low at 0.02 — a tailwind pulling the date sooner.",
       "citation": "https://epoch.ai/data/notable-ai-models"
     }
   ]
