@@ -1,17 +1,17 @@
 {
-  "runId": "refresh-daily-20261219T115925760Z-strong-agi",
-  "ts": "2026-12-19T11:59:25.760Z",
+  "runId": "refresh-hourly-20261219T135331419Z-strong-agi",
+  "ts": "2026-12-19T13:53:31.419Z",
   "definition": "strong-agi",
-  "tAgi": "2039-05-30T02:57:27.742Z",
+  "tAgi": "2039-05-31T06:57:25.906Z",
   "progress": 30.96,
   "band": {
-    "earlyP10": "2031-12-11T08:20:40.582Z",
-    "lateP90": "2046-11-15T21:34:14.902Z",
-    "likelyEarly": "2035-09-04T17:39:04.162Z",
-    "likelyLate": "2043-02-21T12:15:51.322Z"
+    "earlyP10": "2031-12-11T20:41:10.868Z",
+    "lateP90": "2046-11-17T17:13:40.944Z",
+    "likelyEarly": "2035-09-05T13:49:18.387Z",
+    "likelyLate": "2043-02-23T00:05:33.425Z"
   },
   "anchor": "2040-01-01T00:00:00.000Z",
-  "deltaMonths": -7.092606,
+  "deltaMonths": -7.054276,
   "movers": [
     {
       "factorId": "training-compute-growth",
@@ -57,7 +57,7 @@
     },
     {
       "factorId": "capital-formation",
-      "contributionMonths": -1.08606,
+      "contributionMonths": -1.08468,
       "rationale": "AI capital formation is running high at 0.79 — a tailwind pulling the date sooner.",
       "citation": "https://hai.stanford.edu/ai-index/2025-ai-index-report"
     },
@@ -75,8 +75,8 @@
     },
     {
       "factorId": "macro-headwinds",
-      "contributionMonths": 0.903652,
-      "rationale": "Macro & bubble risk is running high at 0.86 — a headwind pushing the date later.",
+      "contributionMonths": 0.901546,
+      "rationale": "Macro & bubble risk is running high at 0.85 — a headwind pushing the date later.",
       "citation": "https://fred.stlouisfed.org/series/RECPROUSM156N"
     },
     {
@@ -111,21 +111,21 @@
     },
     {
       "factorId": "research-velocity",
-      "contributionMonths": -0.342996,
-      "rationale": "Research velocity is running low at 0.28 — a tailwind pulling the date sooner.",
+      "contributionMonths": -0.29694,
+      "rationale": "Research velocity is running low at 0.24 — a tailwind pulling the date sooner.",
       "citation": "https://arxiv.org/list/cs.AI/recent"
+    },
+    {
+      "factorId": "frontier-release-cadence",
+      "contributionMonths": -0.0308,
+      "rationale": "Frontier release cadence is running low at 0.02 — a tailwind pulling the date sooner.",
+      "citation": "https://epoch.ai/data/notable-ai-models"
     },
     {
       "factorId": "adoption-usage",
       "contributionMonths": -0.02618,
       "rationale": "Adoption and usage is running low at 0.02 — a tailwind pulling the date sooner.",
       "citation": "https://openrouter.ai/rankings"
-    },
-    {
-      "factorId": "frontier-release-cadence",
-      "contributionMonths": -0.0238,
-      "rationale": "Frontier release cadence is running low at 0.02 — a tailwind pulling the date sooner.",
-      "citation": "https://epoch.ai/data/notable-ai-models"
     }
   ]
 }
