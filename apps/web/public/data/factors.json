@@ -2,21 +2,21 @@
   {
     "factorId": "adoption-usage",
     "sourceId": "hugging-face-hub",
-    "ts": "2026-12-19T11:59:25.760Z",
-    "raw": 149740140,
-    "normalized": 0.9083709149819066,
+    "ts": "2026-12-20T12:08:48.653Z",
+    "raw": 145433634,
+    "normalized": 0.9069627617911169,
     "confidence": 0.6,
     "citation": "https://huggingface.co/models",
     "quarantined": false,
     "factorName": "Adoption and usage",
     "domain": "adoption",
     "unit": "top20-text-gen-downloads-30d",
-    "notes": "Sum of recent downloads across the top-20 text-generation models: 149,740,140."
+    "notes": "Sum of recent downloads across the top-20 text-generation models: 145,433,634."
   },
   {
     "factorId": "adoption-usage",
     "sourceId": "openrouter-usage",
-    "ts": "2026-12-19T11:59:25.760Z",
+    "ts": "2026-12-20T12:08:48.653Z",
     "raw": 0.66,
     "normalized": 0.66,
     "confidence": 0.76,
@@ -212,7 +212,7 @@
   {
     "factorId": "forecast-consensus-anchor",
     "sourceId": "metaculus-agi-questions",
-    "ts": "2026-12-19T11:59:25.760Z",
+    "ts": "2026-12-20T12:08:48.653Z",
     "raw": 0.6,
     "normalized": 0.6,
     "confidence": 0.7,
@@ -226,7 +226,7 @@
   {
     "factorId": "forecast-consensus-anchor",
     "sourceId": "polymarket-ai",
-    "ts": "2026-12-19T11:59:25.760Z",
+    "ts": "2026-12-20T12:08:48.653Z",
     "raw": 0.58,
     "normalized": 0.58,
     "confidence": 0.66,
@@ -268,7 +268,7 @@
   {
     "factorId": "frontier-benchmark-saturation",
     "sourceId": "lmarena-leaderboard",
-    "ts": "2026-12-19T11:59:25.760Z",
+    "ts": "2026-12-20T12:08:48.653Z",
     "raw": 0.7,
     "normalized": 0.7,
     "confidence": 0.78,
@@ -282,7 +282,7 @@
   {
     "factorId": "frontier-benchmark-saturation",
     "sourceId": "papers-with-code-leaderboards",
-    "ts": "2026-12-19T11:59:25.760Z",
+    "ts": "2026-12-20T12:08:48.653Z",
     "raw": 0.74,
     "normalized": 0.74,
     "confidence": 0.8,
@@ -22652,6 +22652,20 @@
     "notes": "4 major frontier model releases in the last ~9 months (release velocity)."
   },
   {
+    "factorId": "frontier-release-cadence",
+    "sourceId": "epoch-ai-notable-models",
+    "ts": "2026-12-20T11:44:12.735Z",
+    "raw": 4,
+    "normalized": 0.5,
+    "confidence": 0.7,
+    "citation": "https://epoch.ai/data/notable-ai-models",
+    "quarantined": false,
+    "factorName": "Frontier release cadence",
+    "domain": "labs",
+    "unit": "frontier-releases-270d",
+    "notes": "4 major frontier model releases in the last ~9 months (release velocity)."
+  },
+  {
     "factorId": "hardware-supply",
     "sourceId": "tsmc-capacity",
     "ts": "2026-12-15T02:29:01.680Z",
@@ -22794,30 +22808,30 @@
   {
     "factorId": "research-velocity",
     "sourceId": "arxiv-ai-paper-volume",
-    "ts": "2026-12-19T11:59:25.760Z",
-    "raw": 2596,
-    "normalized": 0.4588193708024037,
+    "ts": "2026-12-20T12:08:48.653Z",
+    "raw": 2475,
+    "normalized": 0.4460263110470355,
     "confidence": 0.7,
     "citation": "https://arxiv.org/list/cs.AI/recent",
     "quarantined": false,
     "factorName": "Research velocity",
     "domain": "research",
     "unit": "cs.AI-submissions-14d",
-    "notes": "cs.AI submissions: 2596 (last 14d) vs 3062 (prior 14d)."
+    "notes": "cs.AI submissions: 2475 (last 14d) vs 3074 (prior 14d)."
   },
   {
     "factorId": "research-velocity",
     "sourceId": "github-frontier",
-    "ts": "2026-12-19T11:59:25.760Z",
-    "raw": 23925,
-    "normalized": 0.4873006497341996,
+    "ts": "2026-12-20T12:08:48.653Z",
+    "raw": 24029,
+    "normalized": 0.48951860981522605,
     "confidence": 0.62,
     "citation": "https://github.com/topics/llm",
     "quarantined": false,
     "factorName": "Research velocity",
     "domain": "research",
     "unit": "new-llm-repos-30d",
-    "notes": "New topic:llm repos: 23925 (last 30d) vs 25172 (prior 30d)."
+    "notes": "New topic:llm repos: 24029 (last 30d) vs 25058 (prior 30d)."
   },
   {
     "factorId": "research-velocity",
@@ -22878,7 +22892,7 @@
   {
     "factorId": "frontier-release-cadence",
     "sourceId": "epoch-ai-notable-models",
-    "ts": "2026-12-20T11:44:12.735Z",
+    "ts": "2026-12-20T12:08:48.653Z",
     "raw": 4,
     "normalized": 0.5,
     "confidence": 0.7,
