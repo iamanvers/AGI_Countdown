@@ -2,21 +2,21 @@
   {
     "factorId": "adoption-usage",
     "sourceId": "hugging-face-hub",
-    "ts": "2026-12-21T15:09:42.790Z",
-    "raw": 144118815,
-    "normalized": 0.9065245202811035,
+    "ts": "2026-12-22T13:56:18.338Z",
+    "raw": 140816941,
+    "normalized": 0.9054061006446754,
     "confidence": 0.6,
     "citation": "https://huggingface.co/models",
     "quarantined": false,
     "factorName": "Adoption and usage",
     "domain": "adoption",
     "unit": "top20-text-gen-downloads-30d",
-    "notes": "Sum of recent downloads across the top-20 text-generation models: 144,118,815."
+    "notes": "Sum of recent downloads across the top-20 text-generation models: 140,816,941."
   },
   {
     "factorId": "adoption-usage",
     "sourceId": "openrouter-usage",
-    "ts": "2026-12-21T15:09:42.790Z",
+    "ts": "2026-12-22T13:56:18.338Z",
     "raw": 0.66,
     "normalized": 0.66,
     "confidence": 0.76,
@@ -72,16 +72,16 @@
   {
     "factorId": "capital-formation",
     "sourceId": "nasdaq-index",
-    "ts": "2026-12-18T12:39:41.590Z",
-    "raw": -2.99,
-    "normalized": 0.3506857619481131,
+    "ts": "2026-12-22T13:56:18.338Z",
+    "raw": -2.04,
+    "normalized": 0.39819881853202743,
     "confidence": 0.64,
     "citation": "https://fred.stlouisfed.org/series/NASDAQCOM",
     "quarantined": false,
     "factorName": "AI capital formation",
     "domain": "economics",
     "unit": "momentum",
-    "notes": "NASDAQ Composite momentum -3.0% (recent vs prior, FRED)."
+    "notes": "NASDAQ Composite momentum -2.0% (recent vs prior, FRED)."
   },
   {
     "factorId": "data-availability",
@@ -212,7 +212,7 @@
   {
     "factorId": "forecast-consensus-anchor",
     "sourceId": "metaculus-agi-questions",
-    "ts": "2026-12-21T15:09:42.790Z",
+    "ts": "2026-12-22T13:56:18.338Z",
     "raw": 0.6,
     "normalized": 0.6,
     "confidence": 0.7,
@@ -226,7 +226,7 @@
   {
     "factorId": "forecast-consensus-anchor",
     "sourceId": "polymarket-ai",
-    "ts": "2026-12-21T15:09:42.790Z",
+    "ts": "2026-12-22T13:56:18.338Z",
     "raw": 0.58,
     "normalized": 0.58,
     "confidence": 0.66,
@@ -268,7 +268,7 @@
   {
     "factorId": "frontier-benchmark-saturation",
     "sourceId": "lmarena-leaderboard",
-    "ts": "2026-12-21T15:09:42.790Z",
+    "ts": "2026-12-22T13:56:18.338Z",
     "raw": 0.7,
     "normalized": 0.7,
     "confidence": 0.78,
@@ -282,7 +282,7 @@
   {
     "factorId": "frontier-benchmark-saturation",
     "sourceId": "papers-with-code-leaderboards",
-    "ts": "2026-12-21T15:09:42.790Z",
+    "ts": "2026-12-22T13:56:18.338Z",
     "raw": 0.74,
     "normalized": 0.74,
     "confidence": 0.8,
@@ -22806,6 +22806,20 @@
     "notes": "4 major frontier model releases in the last ~9 months (release velocity)."
   },
   {
+    "factorId": "frontier-release-cadence",
+    "sourceId": "epoch-ai-notable-models",
+    "ts": "2026-12-22T13:37:13.350Z",
+    "raw": 4,
+    "normalized": 0.5,
+    "confidence": 0.7,
+    "citation": "https://epoch.ai/data/notable-ai-models",
+    "quarantined": false,
+    "factorName": "Frontier release cadence",
+    "domain": "labs",
+    "unit": "frontier-releases-270d",
+    "notes": "4 major frontier model releases in the last ~9 months (release velocity)."
+  },
+  {
     "factorId": "hardware-supply",
     "sourceId": "tsmc-capacity",
     "ts": "2026-12-21T15:59:02.122Z",
@@ -22948,30 +22962,30 @@
   {
     "factorId": "research-velocity",
     "sourceId": "arxiv-ai-paper-volume",
-    "ts": "2026-12-21T15:09:42.790Z",
-    "raw": 2494,
-    "normalized": 0.446713236611141,
+    "ts": "2026-12-22T13:56:18.338Z",
+    "raw": 2742,
+    "normalized": 0.4679979518689196,
     "confidence": 0.7,
     "citation": "https://arxiv.org/list/cs.AI/recent",
     "quarantined": false,
     "factorName": "Research velocity",
     "domain": "research",
     "unit": "cs.AI-submissions-14d",
-    "notes": "cs.AI submissions: 2494 (last 14d) vs 3089 (prior 14d)."
+    "notes": "cs.AI submissions: 2742 (last 14d) vs 3117 (prior 14d)."
   },
   {
     "factorId": "research-velocity",
     "sourceId": "github-frontier",
-    "ts": "2026-12-21T15:09:42.790Z",
-    "raw": 24650,
-    "normalized": 0.49631538678371523,
+    "ts": "2026-12-22T13:56:18.338Z",
+    "raw": 24550,
+    "normalized": 0.4966117123495499,
     "confidence": 0.62,
     "citation": "https://github.com/topics/llm",
     "quarantined": false,
     "factorName": "Research velocity",
     "domain": "research",
     "unit": "new-llm-repos-30d",
-    "notes": "New topic:llm repos: 24650 (last 30d) vs 25016 (prior 30d)."
+    "notes": "New topic:llm repos: 24550 (last 30d) vs 24885 (prior 30d)."
   },
   {
     "factorId": "research-velocity",
@@ -23032,7 +23046,7 @@
   {
     "factorId": "frontier-release-cadence",
     "sourceId": "epoch-ai-notable-models",
-    "ts": "2026-12-22T13:37:13.350Z",
+    "ts": "2026-12-22T13:56:18.338Z",
     "raw": 4,
     "normalized": 0.5,
     "confidence": 0.7,
