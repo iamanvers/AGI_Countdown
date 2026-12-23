@@ -1,29 +1,29 @@
 {
-  "runId": "refresh-hourly-20261223T010518545Z-transformative-ai",
-  "ts": "2026-12-23T01:05:18.545Z",
+  "runId": "refresh-hourly-20261223T070453228Z-transformative-ai",
+  "ts": "2026-12-23T07:04:53.228Z",
   "definition": "transformative-ai",
-  "tAgi": "2031-07-19T13:26:58.247Z",
-  "progress": 42.196,
+  "tAgi": "2031-07-19T04:49:44.614Z",
+  "progress": 42.292,
   "band": {
-    "earlyP10": "2028-10-20T20:13:33.214Z",
-    "lateP90": "2034-04-16T06:40:23.280Z",
-    "likelyEarly": "2030-03-05T16:50:15.731Z",
-    "likelyLate": "2032-12-01T10:03:40.763Z"
+    "earlyP10": "2028-10-20T20:22:28.696Z",
+    "lateP90": "2034-04-15T13:17:00.532Z",
+    "likelyEarly": "2030-03-05T12:36:06.655Z",
+    "likelyLate": "2032-11-30T21:03:22.573Z"
   },
   "anchor": "2032-01-01T00:00:00.000Z",
-  "deltaMonths": -5.435499,
+  "deltaMonths": -5.4473,
   "movers": [
-    {
-      "factorId": "capital-formation",
-      "contributionMonths": -1.653792,
-      "rationale": "AI capital formation is running high at 0.86 — a tailwind pulling the date sooner.",
-      "citation": "https://hai.stanford.edu/ai-index/2025-ai-index-report"
-    },
     {
       "factorId": "training-compute-growth",
       "contributionMonths": -1.6524,
       "rationale": "Training compute growth is running high at 0.72 — a tailwind pulling the date sooner.",
       "citation": "https://epoch.ai/data/notable-ai-models"
+    },
+    {
+      "factorId": "capital-formation",
+      "contributionMonths": -1.647996,
+      "rationale": "AI capital formation is running high at 0.85 — a tailwind pulling the date sooner.",
+      "citation": "https://hai.stanford.edu/ai-index/2025-ai-index-report"
     },
     {
       "factorId": "datacenter-capex",
@@ -51,8 +51,8 @@
     },
     {
       "factorId": "macro-headwinds",
-      "contributionMonths": 1.217837,
-      "rationale": "Macro & bubble risk is running high at 0.80 — a headwind pushing the date later.",
+      "contributionMonths": 1.21554,
+      "rationale": "Macro & bubble risk is running high at 0.79 — a headwind pushing the date later.",
       "citation": "https://fred.stlouisfed.org/series/RECPROUSM156N"
     },
     {
@@ -117,8 +117,8 @@
     },
     {
       "factorId": "adoption-usage",
-      "contributionMonths": -0.02805,
-      "rationale": "Adoption and usage is running low at 0.01 — a tailwind pulling the date sooner.",
+      "contributionMonths": -0.04335,
+      "rationale": "Adoption and usage is running low at 0.02 — a tailwind pulling the date sooner.",
       "citation": "https://openrouter.ai/rankings"
     },
     {
