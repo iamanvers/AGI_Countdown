@@ -1,29 +1,29 @@
 {
-  "runId": "refresh-hourly-20261223T070453228Z-transformative-ai",
-  "ts": "2026-12-23T07:04:53.228Z",
+  "runId": "refresh-daily-20261223T134333929Z-transformative-ai",
+  "ts": "2026-12-23T13:43:33.929Z",
   "definition": "transformative-ai",
-  "tAgi": "2031-07-19T04:49:44.614Z",
-  "progress": 42.292,
+  "tAgi": "2031-07-17T05:48:25.234Z",
+  "progress": 42.372,
   "band": {
-    "earlyP10": "2028-10-20T20:22:28.696Z",
-    "lateP90": "2034-04-15T13:17:00.532Z",
-    "likelyEarly": "2030-03-05T12:36:06.655Z",
-    "likelyLate": "2032-11-30T21:03:22.573Z"
+    "earlyP10": "2028-10-20T05:32:37.305Z",
+    "lateP90": "2034-04-12T06:04:13.163Z",
+    "likelyEarly": "2030-03-04T05:40:31.270Z",
+    "likelyLate": "2032-11-28T05:56:19.198Z"
   },
   "anchor": "2032-01-01T00:00:00.000Z",
-  "deltaMonths": -5.4473,
+  "deltaMonths": -5.511671,
   "movers": [
+    {
+      "factorId": "capital-formation",
+      "contributionMonths": -1.682772,
+      "rationale": "AI capital formation is running high at 0.87 — a tailwind pulling the date sooner.",
+      "citation": "https://hai.stanford.edu/ai-index/2025-ai-index-report"
+    },
     {
       "factorId": "training-compute-growth",
       "contributionMonths": -1.6524,
       "rationale": "Training compute growth is running high at 0.72 — a tailwind pulling the date sooner.",
       "citation": "https://epoch.ai/data/notable-ai-models"
-    },
-    {
-      "factorId": "capital-formation",
-      "contributionMonths": -1.647996,
-      "rationale": "AI capital formation is running high at 0.85 — a tailwind pulling the date sooner.",
-      "citation": "https://hai.stanford.edu/ai-index/2025-ai-index-report"
     },
     {
       "factorId": "datacenter-capex",
@@ -51,7 +51,7 @@
     },
     {
       "factorId": "macro-headwinds",
-      "contributionMonths": 1.21554,
+      "contributionMonths": 1.213239,
       "rationale": "Macro & bubble risk is running high at 0.79 — a headwind pushing the date later.",
       "citation": "https://fred.stlouisfed.org/series/RECPROUSM156N"
     },
@@ -111,13 +111,13 @@
     },
     {
       "factorId": "research-velocity",
-      "contributionMonths": -0.319968,
-      "rationale": "Research velocity is running low at 0.35 — a tailwind pulling the date sooner.",
+      "contributionMonths": -0.334512,
+      "rationale": "Research velocity is running low at 0.37 — a tailwind pulling the date sooner.",
       "citation": "https://arxiv.org/list/cs.AI/recent"
     },
     {
       "factorId": "adoption-usage",
-      "contributionMonths": -0.04335,
+      "contributionMonths": -0.0561,
       "rationale": "Adoption and usage is running low at 0.02 — a tailwind pulling the date sooner.",
       "citation": "https://openrouter.ai/rankings"
     },
