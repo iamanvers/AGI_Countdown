@@ -1,5 +1,5 @@
 {
-  "ts": "2026-12-23T14:45:56.293Z",
+  "ts": "2026-12-23T20:28:06.332Z",
   "smoothingAlpha": 0.5,
   "formula": "T_AGI = Anchor + Δfactors",
   "definitions": [
@@ -215,7 +215,7 @@
       "weight": 3,
       "normalization": "zscore",
       "reading": {
-        "normalized": 0.384,
+        "normalized": 0.383,
         "level": 0.539,
         "confidence": 0.673,
         "citation": "https://arxiv.org/list/cs.AI/recent",
@@ -223,15 +223,15 @@
           "applied": true,
           "method": "zscore",
           "sampleSize": 181,
-          "zScore": -0.473,
-          "percentile": 0.409,
-          "volatility": 0.016
+          "zScore": -0.475,
+          "percentile": 0.403,
+          "volatility": 0.015
         }
       },
       "contributionMonths": {
-        "weak-agi": -0.504,
-        "transformative-ai": -0.349,
-        "strong-agi": -0.465
+        "weak-agi": -0.503,
+        "transformative-ai": -0.348,
+        "strong-agi": -0.464
       },
       "sources": [
         {
@@ -269,7 +269,7 @@
           "applied": true,
           "method": "momentum-01",
           "sampleSize": 181,
-          "zScore": -4.81,
+          "zScore": -4.548,
           "percentile": 0.006,
           "volatility": 0
         }
@@ -697,7 +697,7 @@
       "weight": 4,
       "normalization": "log-zscore",
       "reading": {
-        "normalized": 0.887,
+        "normalized": 0.883,
         "level": 0.578,
         "confidence": 0.69,
         "citation": "https://hai.stanford.edu/ai-index/2025-ai-index-report",
@@ -705,15 +705,15 @@
           "applied": true,
           "method": "log-zscore",
           "sampleSize": 181,
-          "zScore": 2.058,
-          "percentile": 1,
+          "zScore": 2.023,
+          "percentile": 0.994,
           "volatility": 0.035
         }
       },
       "contributionMonths": {
-        "weak-agi": -0.979,
-        "transformative-ai": -1.714,
-        "strong-agi": -1.224
+        "weak-agi": -0.975,
+        "transformative-ai": -1.706,
+        "strong-agi": -1.219
       },
       "sources": [
         {
@@ -738,7 +738,7 @@
       "weight": 3,
       "normalization": "zscore",
       "reading": {
-        "normalized": 0.787,
+        "normalized": 0.785,
         "level": 0.168,
         "confidence": 0.65,
         "citation": "https://fred.stlouisfed.org/series/RECPROUSM156N",
@@ -746,15 +746,15 @@
           "applied": true,
           "method": "zscore",
           "sampleSize": 181,
-          "zScore": 1.309,
-          "percentile": 0.657,
+          "zScore": 1.292,
+          "percentile": 0.652,
           "volatility": 0.002
         }
       },
       "contributionMonths": {
-        "weak-agi": 0.692,
-        "transformative-ai": 1.211,
-        "strong-agi": 0.865
+        "weak-agi": 0.691,
+        "transformative-ai": 1.209,
+        "strong-agi": 0.864
       },
       "sources": [
         {
@@ -815,7 +815,7 @@
       "weight": 4,
       "normalization": "momentum-01",
       "reading": {
-        "normalized": 0.006,
+        "normalized": 0.011,
         "level": 0.689,
         "confidence": 0.7,
         "citation": "https://epoch.ai/data/notable-ai-models",
@@ -823,15 +823,15 @@
           "applied": true,
           "method": "momentum-01",
           "sampleSize": 181,
-          "zScore": -1.654,
-          "percentile": 0.006,
+          "zScore": -1.653,
+          "percentile": 0.011,
           "volatility": 0.007
         }
       },
       "contributionMonths": {
-        "weak-agi": -0.008,
-        "transformative-ai": -0.008,
-        "strong-agi": -0.008
+        "weak-agi": -0.015,
+        "transformative-ai": -0.015,
+        "strong-agi": -0.015
       },
       "sources": [
         {
