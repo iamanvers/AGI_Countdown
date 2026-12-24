@@ -1,17 +1,17 @@
 {
-  "runId": "refresh-hourly-20261224T011157681Z-strong-agi",
-  "ts": "2026-12-24T01:11:57.681Z",
+  "runId": "refresh-hourly-20261224T082340749Z-strong-agi",
+  "ts": "2026-12-24T08:23:40.749Z",
   "definition": "strong-agi",
-  "tAgi": "2039-05-21T20:18:03.058Z",
+  "tAgi": "2039-05-21T18:53:46.056Z",
   "progress": 30.88,
   "band": {
-    "earlyP10": "2031-12-10T18:23:15.142Z",
-    "lateP90": "2046-10-30T22:12:50.974Z",
-    "likelyEarly": "2035-08-31T07:20:39.100Z",
-    "likelyLate": "2043-02-09T09:15:27.016Z"
+    "earlyP10": "2031-12-10T22:08:35.306Z",
+    "lateP90": "2046-10-30T15:38:56.806Z",
+    "likelyEarly": "2035-08-31T08:31:10.681Z",
+    "likelyLate": "2043-02-09T05:16:21.431Z"
   },
   "anchor": "2040-01-01T00:00:00.000Z",
-  "deltaMonths": -7.364558,
+  "deltaMonths": -7.366481,
   "movers": [
     {
       "factorId": "training-compute-growth",
@@ -51,7 +51,7 @@
     },
     {
       "factorId": "capital-formation",
-      "contributionMonths": -1.2144,
+      "contributionMonths": -1.20888,
       "rationale": "AI capital formation is running high at 0.88 — a tailwind pulling the date sooner.",
       "citation": "https://hai.stanford.edu/ai-index/2025-ai-index-report"
     },
@@ -81,7 +81,7 @@
     },
     {
       "factorId": "macro-headwinds",
-      "contributionMonths": 0.8622,
+      "contributionMonths": 0.860545,
       "rationale": "Macro & bubble risk is running high at 0.78 — a headwind pushing the date later.",
       "citation": "https://fred.stlouisfed.org/series/RECPROUSM156N"
     },
@@ -111,13 +111,13 @@
     },
     {
       "factorId": "research-velocity",
-      "contributionMonths": -0.464196,
+      "contributionMonths": -0.462984,
       "rationale": "Research velocity is running low at 0.38 — a tailwind pulling the date sooner.",
       "citation": "https://arxiv.org/list/cs.AI/recent"
     },
     {
       "factorId": "frontier-release-cadence",
-      "contributionMonths": -0.0238,
+      "contributionMonths": -0.0308,
       "rationale": "Frontier release cadence is running low at 0.02 — a tailwind pulling the date sooner.",
       "citation": "https://epoch.ai/data/notable-ai-models"
     },
