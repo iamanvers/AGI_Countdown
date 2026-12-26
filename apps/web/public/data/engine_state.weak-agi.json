@@ -1,17 +1,17 @@
 {
-  "runId": "refresh-hourly-20261226T092921142Z-weak-agi",
-  "ts": "2026-12-26T09:29:21.142Z",
+  "runId": "refresh-daily-20261226T125732894Z-weak-agi",
+  "ts": "2026-12-26T12:57:32.894Z",
   "definition": "weak-agi",
-  "tAgi": "2027-10-01T13:32:22.164Z",
+  "tAgi": "2027-10-03T00:23:30.968Z",
   "progress": 76.8875,
   "band": {
-    "earlyP10": "2026-12-26T09:29:21.142Z",
-    "lateP90": "2028-09-30T19:21:34.164Z",
-    "likelyEarly": "2027-04-01T22:37:46.164Z",
-    "likelyLate": "2028-04-01T04:26:58.164Z"
+    "earlyP10": "2026-12-26T12:57:32.894Z",
+    "lateP90": "2028-10-02T06:12:42.968Z",
+    "likelyEarly": "2027-04-03T09:28:54.968Z",
+    "likelyLate": "2028-04-02T15:18:06.968Z"
   },
-  "anchor": "2028-05-20T04:37:15.313Z",
-  "deltaMonths": -7.610124,
+  "anchor": "2028-05-20T05:34:54.421Z",
+  "deltaMonths": -7.563728,
   "movers": [
     {
       "factorId": "frontier-benchmark-saturation",
@@ -39,8 +39,8 @@
     },
     {
       "factorId": "capital-formation",
-      "contributionMonths": -1.022304,
-      "rationale": "AI capital formation is running high at 0.93 — a tailwind pulling the date sooner.",
+      "contributionMonths": -1.017888,
+      "rationale": "AI capital formation is running high at 0.92 — a tailwind pulling the date sooner.",
       "citation": "https://hai.stanford.edu/ai-index/2025-ai-index-report"
     },
     {
@@ -69,7 +69,7 @@
     },
     {
       "factorId": "macro-headwinds",
-      "contributionMonths": 0.677299,
+      "contributionMonths": 0.67595,
       "rationale": "Macro & bubble risk is running high at 0.75 — a headwind pushing the date later.",
       "citation": "https://fred.stlouisfed.org/series/RECPROUSM156N"
     },
@@ -105,8 +105,8 @@
     },
     {
       "factorId": "research-velocity",
-      "contributionMonths": -0.442481,
-      "rationale": "Research velocity is running low at 0.34 — a tailwind pulling the date sooner.",
+      "contributionMonths": -0.399152,
+      "rationale": "Research velocity is running low at 0.30 — a tailwind pulling the date sooner.",
       "citation": "https://arxiv.org/list/cs.AI/recent"
     },
     {

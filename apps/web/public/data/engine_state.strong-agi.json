@@ -1,17 +1,17 @@
 {
-  "runId": "refresh-hourly-20261226T092921142Z-strong-agi",
-  "ts": "2026-12-26T09:29:21.142Z",
+  "runId": "refresh-daily-20261226T125732894Z-strong-agi",
+  "ts": "2026-12-26T12:57:32.894Z",
   "definition": "strong-agi",
-  "tAgi": "2039-05-21T14:31:34.916Z",
+  "tAgi": "2039-05-22T22:32:36.683Z",
   "progress": 30.88,
   "band": {
-    "earlyP10": "2031-12-12T01:50:01.174Z",
-    "lateP90": "2046-10-29T03:13:08.658Z",
-    "likelyEarly": "2035-08-31T20:10:48.045Z",
-    "likelyLate": "2043-02-08T08:52:21.787Z"
+    "earlyP10": "2031-12-12T16:43:17.609Z",
+    "lateP90": "2046-10-31T04:21:55.757Z",
+    "likelyEarly": "2035-09-01T19:37:57.146Z",
+    "likelyLate": "2043-02-10T01:27:16.220Z"
   },
   "anchor": "2040-01-01T00:00:00.000Z",
-  "deltaMonths": -7.372463,
+  "deltaMonths": -7.328633,
   "movers": [
     {
       "factorId": "training-compute-growth",
@@ -51,8 +51,8 @@
     },
     {
       "factorId": "capital-formation",
-      "contributionMonths": -1.27788,
-      "rationale": "AI capital formation is running high at 0.93 — a tailwind pulling the date sooner.",
+      "contributionMonths": -1.27236,
+      "rationale": "AI capital formation is running high at 0.92 — a tailwind pulling the date sooner.",
       "citation": "https://hai.stanford.edu/ai-index/2025-ai-index-report"
     },
     {
@@ -81,7 +81,7 @@
     },
     {
       "factorId": "macro-headwinds",
-      "contributionMonths": 0.846623,
+      "contributionMonths": 0.844937,
       "rationale": "Macro & bubble risk is running high at 0.75 — a headwind pushing the date later.",
       "citation": "https://fred.stlouisfed.org/series/RECPROUSM156N"
     },
@@ -111,8 +111,8 @@
     },
     {
       "factorId": "research-velocity",
-      "contributionMonths": -0.408444,
-      "rationale": "Research velocity is running low at 0.34 — a tailwind pulling the date sooner.",
+      "contributionMonths": -0.368448,
+      "rationale": "Research velocity is running low at 0.30 — a tailwind pulling the date sooner.",
       "citation": "https://arxiv.org/list/cs.AI/recent"
     },
     {
