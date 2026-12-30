@@ -1,17 +1,17 @@
 {
-  "runId": "refresh-daily-20261230T141515826Z-strong-agi",
-  "ts": "2026-12-30T14:15:15.826Z",
+  "runId": "refresh-hourly-20261230T165242094Z-strong-agi",
+  "ts": "2026-12-30T16:52:42.094Z",
   "definition": "strong-agi",
-  "tAgi": "2039-05-09T15:59:02.860Z",
+  "tAgi": "2039-05-08T16:17:32.308Z",
   "progress": 32.26,
   "band": {
-    "earlyP10": "2031-12-09T19:38:26.352Z",
-    "lateP90": "2046-10-07T12:19:39.368Z",
-    "likelyEarly": "2035-08-24T17:48:44.606Z",
-    "likelyLate": "2043-01-22T14:09:21.114Z"
+    "earlyP10": "2031-12-09T11:43:54.320Z",
+    "lateP90": "2046-10-05T20:51:10.296Z",
+    "likelyEarly": "2035-08-24T02:00:43.314Z",
+    "likelyLate": "2043-01-21T06:34:21.302Z"
   },
   "anchor": "2040-01-01T00:00:00.000Z",
-  "deltaMonths": -7.764726,
+  "deltaMonths": -7.797159,
   "movers": [
     {
       "factorId": "training-compute-growth",
@@ -51,8 +51,8 @@
     },
     {
       "factorId": "capital-formation",
-      "contributionMonths": -1.25856,
-      "rationale": "AI capital formation is running high at 0.91 — a tailwind pulling the date sooner.",
+      "contributionMonths": -1.2765,
+      "rationale": "AI capital formation is running high at 0.93 — a tailwind pulling the date sooner.",
       "citation": "https://hai.stanford.edu/ai-index/2025-ai-index-report"
     },
     {
@@ -81,8 +81,8 @@
     },
     {
       "factorId": "macro-headwinds",
-      "contributionMonths": 0.819232,
-      "rationale": "Macro & bubble risk is running high at 0.71 — a headwind pushing the date later.",
+      "contributionMonths": 0.818071,
+      "rationale": "Macro & bubble risk is running high at 0.70 — a headwind pushing the date later.",
       "citation": "https://fred.stlouisfed.org/series/RECPROUSM156N"
     },
     {
@@ -111,8 +111,8 @@
     },
     {
       "factorId": "research-velocity",
-      "contributionMonths": -0.464196,
-      "rationale": "Research velocity is running low at 0.38 — a tailwind pulling the date sooner.",
+      "contributionMonths": -0.477528,
+      "rationale": "Research velocity is running low at 0.39 — a tailwind pulling the date sooner.",
       "citation": "https://arxiv.org/list/cs.AI/recent"
     },
     {
