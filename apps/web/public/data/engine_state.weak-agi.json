@@ -1,17 +1,17 @@
 {
-  "runId": "refresh-hourly-20270101T011350640Z-weak-agi",
-  "ts": "2027-01-01T01:13:50.640Z",
+  "runId": "refresh-hourly-20270101T092359511Z-weak-agi",
+  "ts": "2027-01-01T09:23:59.511Z",
   "definition": "weak-agi",
-  "tAgi": "2027-09-09T12:08:20.819Z",
-  "progress": 80.75,
+  "tAgi": "2027-09-09T07:11:04.944Z",
+  "progress": 80.8125,
   "band": {
-    "earlyP10": "2027-01-01T01:13:50.640Z",
-    "lateP90": "2028-09-08T17:57:32.819Z",
-    "likelyEarly": "2027-03-10T21:13:44.819Z",
-    "likelyLate": "2028-03-10T03:02:56.819Z"
+    "earlyP10": "2027-01-01T09:23:59.511Z",
+    "lateP90": "2028-09-08T13:00:16.944Z",
+    "likelyEarly": "2027-03-10T16:16:28.944Z",
+    "likelyLate": "2028-03-09T22:05:40.944Z"
   },
-  "anchor": "2028-05-20T00:28:17.050Z",
-  "deltaMonths": -8.329168,
+  "anchor": "2028-05-20T02:20:46.671Z",
+  "deltaMonths": -8.338517,
   "movers": [
     {
       "factorId": "frontier-benchmark-saturation",
@@ -39,7 +39,7 @@
     },
     {
       "factorId": "capital-formation",
-      "contributionMonths": -1.025616,
+      "contributionMonths": -1.0212,
       "rationale": "AI capital formation is running high at 0.93 — a tailwind pulling the date sooner.",
       "citation": "https://hai.stanford.edu/ai-index/2025-ai-index-report"
     },
@@ -68,16 +68,16 @@
       "citation": "https://epoch.ai/blog/will-we-run-out-of-data-limits-of-llm-scaling-based-on-human-generated-data"
     },
     {
-      "factorId": "macro-headwinds",
-      "contributionMonths": 0.648386,
-      "rationale": "Macro & bubble risk is running high at 0.69 — a headwind pushing the date later.",
-      "citation": "https://fred.stlouisfed.org/series/RECPROUSM156N"
-    },
-    {
       "factorId": "adoption-usage",
-      "contributionMonths": -0.6426,
+      "contributionMonths": -0.6528,
       "rationale": "Adoption and usage is running low at 0.32 — a tailwind pulling the date sooner.",
       "citation": "https://openrouter.ai/rankings"
+    },
+    {
+      "factorId": "macro-headwinds",
+      "contributionMonths": 0.647447,
+      "rationale": "Macro & bubble risk is running high at 0.69 — a headwind pushing the date later.",
+      "citation": "https://fred.stlouisfed.org/series/RECPROUSM156N"
     },
     {
       "factorId": "policy-friction",
@@ -105,7 +105,7 @@
     },
     {
       "factorId": "research-velocity",
-      "contributionMonths": -0.49894,
+      "contributionMonths": -0.501566,
       "rationale": "Research velocity is running low at 0.38 — a tailwind pulling the date sooner.",
       "citation": "https://arxiv.org/list/cs.AI/recent"
     },
