@@ -1,17 +1,17 @@
 {
-  "runId": "refresh-hourly-20270102T050852591Z-weak-agi",
-  "ts": "2027-01-02T05:08:52.591Z",
+  "runId": "refresh-hourly-20270102T131000277Z-weak-agi",
+  "ts": "2027-01-02T13:10:00.277Z",
   "definition": "weak-agi",
-  "tAgi": "2027-09-13T06:19:13.325Z",
+  "tAgi": "2027-09-12T23:27:13.421Z",
   "progress": 80.8875,
   "band": {
-    "earlyP10": "2027-01-02T05:08:52.591Z",
-    "lateP90": "2028-09-12T12:08:25.325Z",
-    "likelyEarly": "2027-03-14T15:24:37.325Z",
-    "likelyLate": "2028-03-13T21:13:49.325Z"
+    "earlyP10": "2027-01-02T13:10:00.277Z",
+    "lateP90": "2028-09-12T05:16:25.421Z",
+    "likelyEarly": "2027-03-14T08:32:37.421Z",
+    "likelyLate": "2028-03-13T14:21:49.421Z"
   },
-  "anchor": "2028-05-20T01:50:25.038Z",
-  "deltaMonths": -8.207588,
+  "anchor": "2028-05-19T23:28:13.850Z",
+  "deltaMonths": -8.213744,
   "movers": [
     {
       "factorId": "frontier-benchmark-saturation",
@@ -39,8 +39,8 @@
     },
     {
       "factorId": "capital-formation",
-      "contributionMonths": -1.0212,
-      "rationale": "AI capital formation is running high at 0.93 — a tailwind pulling the date sooner.",
+      "contributionMonths": -1.016784,
+      "rationale": "AI capital formation is running high at 0.92 — a tailwind pulling the date sooner.",
       "citation": "https://hai.stanford.edu/ai-index/2025-ai-index-report"
     },
     {
@@ -75,7 +75,7 @@
     },
     {
       "factorId": "macro-headwinds",
-      "contributionMonths": 0.643204,
+      "contributionMonths": 0.642258,
       "rationale": "Macro & bubble risk is running high at 0.68 — a headwind pushing the date later.",
       "citation": "https://fred.stlouisfed.org/series/RECPROUSM156N"
     },
@@ -111,7 +111,7 @@
     },
     {
       "factorId": "research-velocity",
-      "contributionMonths": -0.338754,
+      "contributionMonths": -0.34138,
       "rationale": "Research velocity is running low at 0.26 — a tailwind pulling the date sooner.",
       "citation": "https://arxiv.org/list/cs.AI/recent"
     },
@@ -123,7 +123,7 @@
     },
     {
       "factorId": "frontier-release-cadence",
-      "contributionMonths": -0.0238,
+      "contributionMonths": -0.0308,
       "rationale": "Frontier release cadence is running low at 0.02 — a tailwind pulling the date sooner.",
       "citation": "https://epoch.ai/data/notable-ai-models"
     }
