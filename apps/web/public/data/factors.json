@@ -2,21 +2,21 @@
   {
     "factorId": "adoption-usage",
     "sourceId": "hugging-face-hub",
-    "ts": "2027-01-01T14:54:44.685Z",
-    "raw": 151937027,
-    "normalized": 0.9090737360192807,
+    "ts": "2027-01-02T13:38:16.204Z",
+    "raw": 150831976,
+    "normalized": 0.9087214911815023,
     "confidence": 0.6,
     "citation": "https://huggingface.co/models",
     "quarantined": false,
     "factorName": "Adoption and usage",
     "domain": "adoption",
     "unit": "top20-text-gen-downloads-30d",
-    "notes": "Sum of recent downloads across the top-20 text-generation models: 151,937,027."
+    "notes": "Sum of recent downloads across the top-20 text-generation models: 150,831,976."
   },
   {
     "factorId": "adoption-usage",
     "sourceId": "openrouter-usage",
-    "ts": "2027-01-01T14:54:44.685Z",
+    "ts": "2027-01-02T13:38:16.204Z",
     "raw": 0.66,
     "normalized": 0.66,
     "confidence": 0.76,
@@ -72,7 +72,7 @@
   {
     "factorId": "capital-formation",
     "sourceId": "nasdaq-index",
-    "ts": "2027-01-01T14:54:44.685Z",
+    "ts": "2027-01-02T13:38:16.204Z",
     "raw": 3.97,
     "normalized": 0.6985022718716989,
     "confidence": 0.64,
@@ -212,7 +212,7 @@
   {
     "factorId": "forecast-consensus-anchor",
     "sourceId": "metaculus-agi-questions",
-    "ts": "2027-01-01T14:54:44.685Z",
+    "ts": "2027-01-02T13:38:16.204Z",
     "raw": 0.6,
     "normalized": 0.6,
     "confidence": 0.7,
@@ -226,7 +226,7 @@
   {
     "factorId": "forecast-consensus-anchor",
     "sourceId": "polymarket-ai",
-    "ts": "2027-01-01T14:54:44.685Z",
+    "ts": "2027-01-02T13:38:16.204Z",
     "raw": 0.58,
     "normalized": 0.58,
     "confidence": 0.66,
@@ -268,7 +268,7 @@
   {
     "factorId": "frontier-benchmark-saturation",
     "sourceId": "lmarena-leaderboard",
-    "ts": "2027-01-01T14:54:44.685Z",
+    "ts": "2027-01-02T13:38:16.204Z",
     "raw": 0.7,
     "normalized": 0.7,
     "confidence": 0.78,
@@ -282,7 +282,7 @@
   {
     "factorId": "frontier-benchmark-saturation",
     "sourceId": "papers-with-code-leaderboards",
-    "ts": "2027-01-01T14:54:44.685Z",
+    "ts": "2027-01-02T13:38:16.204Z",
     "raw": 0.74,
     "normalized": 0.74,
     "confidence": 0.8,
@@ -23548,6 +23548,20 @@
     "notes": "4 major frontier model releases in the last ~9 months (release velocity)."
   },
   {
+    "factorId": "frontier-release-cadence",
+    "sourceId": "epoch-ai-notable-models",
+    "ts": "2027-01-02T13:10:00.277Z",
+    "raw": 4,
+    "normalized": 0.5,
+    "confidence": 0.7,
+    "citation": "https://epoch.ai/data/notable-ai-models",
+    "quarantined": false,
+    "factorName": "Frontier release cadence",
+    "domain": "labs",
+    "unit": "frontier-releases-270d",
+    "notes": "4 major frontier model releases in the last ~9 months (release velocity)."
+  },
+  {
     "factorId": "hardware-supply",
     "sourceId": "tsmc-capacity",
     "ts": "2026-12-28T17:08:21.271Z",
@@ -23690,30 +23704,30 @@
   {
     "factorId": "research-velocity",
     "sourceId": "arxiv-ai-paper-volume",
-    "ts": "2027-01-01T14:54:44.685Z",
-    "raw": 2281,
-    "normalized": 0.4329916476841306,
+    "ts": "2027-01-02T13:38:16.204Z",
+    "raw": 2145,
+    "normalized": 0.4210009813542689,
     "confidence": 0.7,
     "citation": "https://arxiv.org/list/cs.AI/recent",
     "quarantined": false,
     "factorName": "Research velocity",
     "domain": "research",
     "unit": "cs.AI-submissions-14d",
-    "notes": "cs.AI submissions: 2281 (last 14d) vs 2987 (prior 14d)."
+    "notes": "cs.AI submissions: 2145 (last 14d) vs 2950 (prior 14d)."
   },
   {
     "factorId": "research-velocity",
     "sourceId": "github-frontier",
-    "ts": "2027-01-01T14:54:44.685Z",
-    "raw": 26083,
-    "normalized": 0.5034064809989771,
+    "ts": "2027-01-02T13:38:16.204Z",
+    "raw": 25514,
+    "normalized": 0.49430409175449475,
     "confidence": 0.62,
     "citation": "https://github.com/topics/llm",
     "quarantined": false,
     "factorName": "Research velocity",
     "domain": "research",
     "unit": "new-llm-repos-30d",
-    "notes": "New topic:llm repos: 26083 (last 30d) vs 25730 (prior 30d)."
+    "notes": "New topic:llm repos: 25514 (last 30d) vs 26102 (prior 30d)."
   },
   {
     "factorId": "research-velocity",
@@ -23774,7 +23788,7 @@
   {
     "factorId": "frontier-release-cadence",
     "sourceId": "epoch-ai-notable-models",
-    "ts": "2027-01-02T13:10:00.277Z",
+    "ts": "2027-01-02T13:38:16.204Z",
     "raw": 4,
     "normalized": 0.5,
     "confidence": 0.7,
